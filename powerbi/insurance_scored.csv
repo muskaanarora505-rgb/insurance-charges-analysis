@@ -1,0 +1,1338 @@
+customer_id,age,sex,bmi,children,smoker,region,charges,bmi_category,age_group,predicted_charges,residual,dataset,risk_segment,saving_if_quit
+1,19,female,27.9,0,yes,southwest,16884.924,Over,18-30,17245.78,-360.86,Train,Elevated: smoker,14382.73
+2,18,male,33.77,1,no,southeast,1725.5523,Obese,18-30,3622.65,-1897.1,Train,Moderate: obese non-smoker,0.0
+3,28,male,33.0,3,no,southeast,4449.462,Obese,18-30,6450.27,-2000.81,Test,Moderate: obese non-smoker,0.0
+4,33,male,22.705,0,no,northwest,21984.47061,Normal,31-45,5376.84,16607.63,Train,Standard,0.0
+5,32,male,28.88,0,no,northwest,3866.8552,Over,31-45,5124.84,-1257.98,Train,Standard,0.0
+6,31,female,25.74,0,no,southeast,3756.6216,Over,31-45,5215.77,-1459.15,Test,Standard,0.0
+7,46,female,33.44,1,no,southeast,8240.5896,Obese,46-60,9835.47,-1594.88,Train,Moderate: obese non-smoker,0.0
+8,37,female,27.74,3,no,northwest,7281.5056,Over,31-45,9271.93,-1990.42,Train,Standard,0.0
+9,37,male,29.83,2,no,northeast,6406.4107,Over,31-45,8201.31,-1794.9,Train,Standard,0.0
+10,60,female,25.84,0,no,northwest,28923.13692,Over,46-60,14469.87,14453.27,Train,Standard,0.0
+11,25,male,26.22,0,no,northeast,2721.3208,Over,18-30,4397.95,-1676.63,Train,Standard,0.0
+12,62,female,26.29,0,yes,southeast,27808.7251,Over,61+,28417.53,-608.8,Train,Elevated: smoker,13542.99
+13,23,male,34.4,0,no,southwest,1826.843,Obese,18-30,2719.84,-893.0,Train,Moderate: obese non-smoker,0.0
+14,56,female,39.82,0,no,southeast,11090.7178,Obese,46-60,12472.5,-1381.78,Train,Moderate: obese non-smoker,0.0
+15,27,male,42.13,0,yes,southeast,39611.7577,Obese,18-30,40614.7,-1002.94,Train,High: smoker & obese,36753.68
+16,19,male,24.6,1,no,southwest,1837.237,Normal,18-30,2971.97,-1134.73,Train,Standard,0.0
+17,52,female,30.78,1,no,northeast,10797.3362,Obese,46-60,12725.48,-1928.14,Test,Moderate: obese non-smoker,0.0
+18,23,male,23.845,0,no,northeast,2395.17155,Normal,18-30,4151.23,-1756.06,Test,Standard,0.0
+19,56,male,40.3,0,no,southwest,10602.385,Obese,46-60,11125.09,-522.7,Train,Moderate: obese non-smoker,0.0
+20,30,male,35.3,0,yes,southwest,36837.467,Obese,18-30,36975.11,-137.64,Train,High: smoker & obese,33191.31
+21,60,female,36.005,0,no,northeast,13228.84695,Obese,46-60,14994.59,-1765.74,Train,Moderate: obese non-smoker,0.0
+22,30,female,32.4,1,no,southwest,4149.736,Obese,18-30,5294.67,-1144.93,Train,Moderate: obese non-smoker,0.0
+23,18,male,34.1,0,no,southeast,1137.011,Obese,18-30,2835.79,-1698.78,Train,Moderate: obese non-smoker,0.0
+24,34,female,31.92,1,yes,northeast,37701.8768,Obese,31-45,39033.17,-1331.29,Test,High: smoker & obese,31428.37
+25,37,male,28.025,2,no,northwest,6203.90175,Over,31-45,7782.81,-1578.91,Train,Standard,0.0
+26,59,female,27.72,3,no,southeast,14001.1338,Over,46-60,15946.66,-1945.53,Test,Standard,0.0
+27,63,female,23.085,0,no,northeast,14451.83515,Normal,61+,16218.41,-1766.57,Test,Standard,0.0
+28,55,female,32.775,2,no,northwest,12268.63225,Obese,46-60,14161.27,-1892.64,Train,Moderate: obese non-smoker,0.0
+29,23,male,17.385,1,no,northwest,2775.19215,Under,18-30,4555.55,-1780.36,Train,Standard,0.0
+30,31,male,36.3,2,yes,southwest,38711.0,Obese,31-45,39241.4,-530.4,Train,High: smoker & obese,33712.88
+31,22,male,35.6,0,yes,southwest,35585.576,Obese,18-30,35936.31,-350.73,Train,High: smoker & obese,33347.78
+32,18,female,26.315,0,no,northeast,2198.18985,Over,18-30,4305.99,-2107.8,Train,Standard,0.0
+33,19,female,28.6,5,no,southwest,4687.797,Over,18-30,6777.81,-2090.01,Train,Standard,0.0
+34,63,male,28.31,0,no,northwest,13770.0979,Over,61+,15038.84,-1268.74,Train,Standard,0.0
+35,28,male,36.4,1,yes,southwest,51194.55914,Obese,18-30,37978.03,13216.53,Train,High: smoker & obese,33765.04
+36,19,male,20.425,0,no,northwest,1625.43375,Normal,18-30,3308.43,-1683.0,Test,Standard,0.0
+37,62,female,32.965,3,no,northwest,15612.19335,Obese,61+,17792.21,-2180.02,Train,Moderate: obese non-smoker,0.0
+38,26,male,20.8,0,no,southwest,2302.3,Normal,18-30,3068.77,-766.47,Train,Standard,0.0
+39,35,male,36.67,1,yes,northeast,39774.2763,Obese,31-45,40985.07,-1210.79,Train,High: smoker & obese,33905.87
+40,60,male,39.9,0,yes,southwest,48173.361,Obese,46-60,48330.77,-157.41,Test,High: smoker & obese,35590.56
+41,24,female,26.6,0,no,northeast,3046.062,Over,18-30,4960.22,-1914.16,Train,Standard,0.0
+42,31,female,36.63,2,no,southeast,4949.7587,Obese,31-45,6869.2,-1919.44,Train,Moderate: obese non-smoker,0.0
+43,41,male,21.78,1,no,southeast,6272.4772,Normal,31-45,7614.43,-1341.95,Test,Standard,0.0
+44,37,female,30.8,2,no,southeast,6313.759,Obese,31-45,8193.03,-1879.27,Train,Moderate: obese non-smoker,0.0
+45,38,male,37.05,1,no,northeast,6079.6715,Obese,31-45,7773.22,-1693.55,Test,Moderate: obese non-smoker,0.0
+46,55,male,37.3,0,no,southwest,20630.28351,Obese,46-60,10766.91,9863.37,Test,Moderate: obese non-smoker,0.0
+47,18,female,38.665,2,no,northeast,3393.35635,Obese,18-30,5947.28,-2553.92,Train,Moderate: obese non-smoker,0.0
+48,28,female,34.77,0,no,northwest,3556.9223,Obese,18-30,5230.92,-1674.0,Train,Moderate: obese non-smoker,0.0
+49,60,female,24.53,0,no,southeast,12629.8967,Normal,46-60,14035.68,-1405.78,Train,Standard,0.0
+50,36,male,35.2,1,yes,southeast,38709.176,Obese,31-45,39576.45,-867.27,Test,High: smoker & obese,33139.15
+51,18,female,35.625,0,no,northeast,2211.13075,Obese,18-30,4404.32,-2193.19,Train,Moderate: obese non-smoker,0.0
+52,21,female,33.63,2,no,northwest,3579.8287,Obese,18-30,5848.25,-2268.42,Test,Moderate: obese non-smoker,0.0
+53,48,male,28.0,1,yes,southwest,23568.272,Over,46-60,23427.81,140.46,Train,Elevated: smoker,14434.89
+54,36,male,34.43,0,yes,southeast,37742.5757,Obese,31-45,38397.12,-654.54,Train,High: smoker & obese,32737.53
+55,40,female,28.69,3,no,northwest,8059.6791,Over,31-45,10008.81,-1949.13,Train,Standard,0.0
+56,58,male,36.955,2,yes,northwest,47496.49445,Obese,46-60,48651.55,-1155.06,Train,High: smoker & obese,34054.52
+57,58,female,31.825,2,no,northeast,13607.36875,Obese,46-60,15775.81,-2168.44,Train,Moderate: obese non-smoker,0.0
+58,18,male,31.68,2,yes,southeast,34303.1672,Obese,18-30,35727.33,-1424.16,Test,High: smoker & obese,31303.19
+59,53,female,22.88,1,yes,southeast,23244.7902,Normal,46-60,23860.58,-615.79,Train,Elevated: smoker,11764.41
+60,34,female,37.335,2,no,northwest,5989.52365,Obese,31-45,7910.4,-1920.88,Train,Moderate: obese non-smoker,0.0
+61,43,male,27.36,3,no,northeast,8606.2174,Over,31-45,10566.9,-1960.68,Train,Standard,0.0
+62,25,male,33.66,4,no,southeast,4504.6624,Obese,18-30,6769.71,-2265.05,Train,Moderate: obese non-smoker,0.0
+63,64,male,24.7,1,no,northwest,30166.61817,Normal,61+,16299.55,13867.07,Train,Standard,0.0
+64,28,female,25.935,1,no,northwest,4133.64165,Over,18-30,5912.76,-1779.12,Test,Standard,0.0
+65,20,female,22.42,0,yes,northwest,14711.7438,Normal,18-30,15616.5,-904.76,Train,Elevated: smoker,11524.48
+66,19,female,28.9,0,no,southwest,1743.214,Over,18-30,2854.74,-1111.53,Train,Standard,0.0
+67,61,female,39.1,2,no,southwest,14235.072,Obese,61+,15440.5,-1205.43,Train,Moderate: obese non-smoker,0.0
+68,40,male,26.315,1,no,northwest,6389.37785,Over,31-45,7757.69,-1368.31,Train,Standard,0.0
+69,40,female,36.19,0,no,southeast,5920.1041,Obese,31-45,7324.76,-1404.66,Train,Moderate: obese non-smoker,0.0
+70,28,male,23.98,3,yes,southeast,17663.1442,Normal,18-30,18687.68,-1024.54,Train,Elevated: smoker,12338.15
+71,27,female,24.75,0,yes,southeast,16577.7795,Normal,18-30,17272.18,-694.4,Train,Elevated: smoker,12739.76
+72,31,male,28.5,5,no,northeast,6799.458,Over,31-45,9289.35,-2489.89,Test,Standard,0.0
+73,53,female,28.1,3,no,southwest,11741.726,Over,46-60,12980.22,-1238.49,Train,Standard,0.0
+74,58,male,32.01,1,no,southeast,11946.6259,Obese,46-60,13408.94,-1462.31,Train,Moderate: obese non-smoker,0.0
+75,44,male,27.4,2,no,southwest,7726.854,Over,31-45,8551.01,-824.16,Train,Standard,0.0
+76,57,male,34.01,0,no,northwest,11356.6609,Obese,46-60,12654.3,-1297.64,Train,Moderate: obese non-smoker,0.0
+77,29,female,29.59,1,no,southeast,3947.4131,Over,18-30,5606.22,-1658.81,Train,Standard,0.0
+78,21,male,35.53,0,no,southeast,1532.4697,Obese,18-30,3116.5,-1584.03,Train,Moderate: obese non-smoker,0.0
+79,22,female,39.805,0,no,northeast,2755.02095,Obese,18-30,4775.57,-2020.55,Train,Moderate: obese non-smoker,0.0
+80,41,female,32.965,0,no,northwest,6571.02435,Obese,31-45,8060.77,-1489.75,Train,Moderate: obese non-smoker,0.0
+81,31,male,26.885,1,no,northeast,4441.21315,Over,31-45,6166.31,-1725.1,Train,Standard,0.0
+82,45,female,38.285,0,no,northeast,7935.29115,Obese,31-45,9585.87,-1650.58,Test,Moderate: obese non-smoker,0.0
+83,22,male,37.62,1,yes,southeast,37165.1638,Obese,18-30,38398.01,-1232.85,Train,High: smoker & obese,34401.37
+84,48,female,41.23,4,no,northwest,11033.6617,Obese,46-60,13199.51,-2165.85,Train,Moderate: obese non-smoker,0.0
+85,37,female,34.8,2,yes,southwest,39836.519,Obese,31-45,40449.5,-612.98,Train,High: smoker & obese,32930.52
+86,45,male,22.895,2,yes,northwest,21098.55405,Normal,31-45,21742.42,-643.87,Train,Elevated: smoker,11772.23
+87,57,female,31.16,0,yes,northwest,43578.9394,Obese,46-60,44412.6,-833.66,Test,High: smoker & obese,31031.97
+88,56,female,27.2,0,no,southwest,11073.176,Over,46-60,11760.9,-687.72,Test,Standard,0.0
+89,46,female,27.74,0,no,northwest,8026.6666,Over,46-60,9368.09,-1341.42,Train,Standard,0.0
+90,55,female,26.98,0,no,northwest,11082.5772,Over,46-60,12465.48,-1382.9,Train,Standard,0.0
+91,21,female,39.49,0,no,southeast,2026.9741,Obese,18-30,3786.21,-1759.24,Train,Moderate: obese non-smoker,0.0
+92,53,female,24.795,1,no,northwest,10942.13205,Normal,46-60,12525.33,-1583.2,Train,Standard,0.0
+93,59,male,29.83,3,yes,northeast,30184.9367,Over,46-60,31494.44,-1309.5,Train,Elevated: smoker,15389.38
+94,35,male,34.77,2,no,northwest,5729.0053,Obese,31-45,7445.62,-1716.61,Train,Moderate: obese non-smoker,0.0
+95,64,female,31.3,2,yes,southwest,47291.055,Obese,61+,47926.28,-635.22,Train,High: smoker & obese,31104.99
+96,28,female,37.62,1,no,southeast,3766.8838,Obese,18-30,5546.26,-1779.38,Train,Moderate: obese non-smoker,0.0
+97,54,female,30.8,3,no,southwest,12105.32,Obese,46-60,13500.75,-1395.43,Train,Moderate: obese non-smoker,0.0
+98,55,male,38.28,0,no,southeast,10226.2842,Obese,46-60,11399.55,-1173.27,Train,Moderate: obese non-smoker,0.0
+99,56,male,19.95,0,yes,northeast,22412.6485,Normal,46-60,22874.09,-461.44,Test,Elevated: smoker,10236.19
+100,38,male,19.3,0,yes,southwest,15820.699,Normal,31-45,15338.74,481.96,Test,Elevated: smoker,9897.16
+101,41,female,31.6,0,no,southwest,6186.127,Obese,31-45,6986.25,-800.12,Train,Moderate: obese non-smoker,0.0
+102,30,male,25.46,0,no,northeast,3645.0894,Over,18-30,5209.25,-1564.16,Train,Standard,0.0
+103,18,female,30.115,0,no,northeast,21344.8467,Obese,18-30,4450.13,16894.72,Train,Moderate: obese non-smoker,0.0
+104,61,female,29.92,3,yes,southeast,30942.1918,Over,61+,32202.32,-1260.13,Train,Elevated: smoker,15436.32
+105,34,female,27.5,1,no,southwest,5003.853,Over,31-45,5946.45,-942.6,Train,Standard,0.0
+106,20,male,28.025,1,yes,northwest,17560.37975,Over,18-30,18574.83,-1014.45,Train,Elevated: smoker,14447.93
+107,19,female,28.4,1,no,southwest,2331.519,Over,18-30,3643.01,-1311.49,Train,Standard,0.0
+108,26,male,30.875,2,no,northwest,3877.30425,Obese,18-30,5814.84,-1937.54,Train,Moderate: obese non-smoker,0.0
+109,29,male,27.94,0,no,southeast,2867.1196,Over,18-30,4133.19,-1266.07,Train,Standard,0.0
+110,63,male,35.09,0,yes,southeast,47055.5321,Obese,61+,47794.9,-739.37,Train,High: smoker & obese,33081.77
+111,54,male,33.63,1,no,northwest,10825.2537,Obese,46-60,12292.22,-1466.97,Test,Moderate: obese non-smoker,0.0
+112,55,female,29.7,2,no,southwest,11881.358,Over,46-60,12925.23,-1043.87,Train,Standard,0.0
+113,37,male,30.8,0,no,southwest,4646.759,Obese,31-45,5281.37,-634.61,Train,Moderate: obese non-smoker,0.0
+114,21,female,35.72,0,no,northwest,2404.7338,Obese,18-30,4262.64,-1857.91,Train,Moderate: obese non-smoker,0.0
+115,52,male,32.205,3,no,northeast,11488.31695,Obese,46-60,13579.23,-2090.91,Train,Moderate: obese non-smoker,0.0
+116,60,male,28.595,0,no,northeast,30259.99556,Over,46-60,14177.83,16082.17,Test,Standard,0.0
+117,58,male,49.06,0,no,southeast,11381.3254,Obese,46-60,12483.07,-1101.74,Train,Moderate: obese non-smoker,0.0
+118,29,female,27.94,1,yes,southeast,19107.7796,Over,18-30,20023.53,-915.75,Train,Elevated: smoker,14403.6
+119,49,female,27.17,0,no,southeast,8601.3293,Over,46-60,9886.71,-1285.38,Test,Standard,0.0
+120,37,female,23.37,2,no,northwest,6686.4313,Normal,31-45,8524.15,-1837.72,Train,Standard,0.0
+121,44,male,37.1,2,no,southwest,7740.337,Obese,31-45,8646.1,-905.76,Train,Moderate: obese non-smoker,0.0
+122,18,male,23.75,0,no,northeast,1705.6245,Normal,18-30,3624.69,-1919.07,Train,Standard,0.0
+123,20,female,28.975,0,no,northwest,2257.47525,Over,18-30,4037.51,-1780.03,Test,Standard,0.0
+124,44,male,31.35,1,yes,northeast,39556.4945,Obese,31-45,40560.22,-1003.73,Train,High: smoker & obese,31131.07
+125,47,female,33.915,3,no,northwest,10115.00885,Obese,46-60,12156.56,-2041.55,Train,Moderate: obese non-smoker,0.0
+126,26,female,28.785,0,no,northeast,3385.39915,Over,18-30,5224.39,-1838.99,Train,Standard,0.0
+127,19,female,28.3,0,yes,southwest,17081.08,Over,18-30,17451.09,-370.01,Train,Elevated: smoker,14591.36
+128,52,female,37.4,0,no,southwest,9634.538,Obese,46-60,10366.96,-732.42,Train,Moderate: obese non-smoker,0.0
+129,32,female,17.765,2,yes,northwest,32734.1863,Under,31-45,16584.65,16149.54,Train,Elevated: smoker,9096.54
+130,38,male,34.7,2,no,southwest,6082.405,Obese,31-45,7057.51,-975.11,Test,Moderate: obese non-smoker,0.0
+131,59,female,26.505,0,no,northeast,12815.44495,Over,46-60,14482.99,-1667.55,Train,Standard,0.0
+132,61,female,22.04,0,no,northeast,13616.3586,Normal,61+,15357.74,-1741.38,Train,Standard,0.0
+133,53,female,35.9,2,no,southwest,11163.568,Obese,46-60,12306.98,-1143.41,Test,Moderate: obese non-smoker,0.0
+134,19,male,25.555,0,no,northwest,1632.56445,Over,18-30,3265.78,-1633.22,Train,Standard,0.0
+135,20,female,28.785,0,no,northeast,2457.21115,Over,18-30,4472.59,-2015.38,Train,Standard,0.0
+136,22,female,28.05,0,no,southeast,2155.6815,Over,18-30,3818.99,-1663.31,Train,Standard,0.0
+137,19,male,34.1,0,no,southwest,1261.442,Obese,18-30,2284.6,-1023.16,Train,Moderate: obese non-smoker,0.0
+138,22,male,25.175,0,no,northwest,2045.68525,Over,18-30,3585.34,-1539.65,Train,Standard,0.0
+139,54,female,31.9,3,no,southeast,27322.73386,Obese,46-60,14132.39,13190.34,Train,Moderate: obese non-smoker,0.0
+140,22,female,36.0,0,no,southwest,2166.732,Obese,18-30,3287.84,-1121.11,Test,Moderate: obese non-smoker,0.0
+141,34,male,22.42,2,no,northeast,27375.90478,Normal,31-45,7589.53,19786.37,Train,Standard,0.0
+142,26,male,32.49,1,no,northeast,3490.5491,Obese,18-30,5450.8,-1960.25,Train,Moderate: obese non-smoker,0.0
+143,34,male,25.3,2,yes,southeast,18972.495,Over,31-45,19713.64,-741.15,Train,Elevated: smoker,13026.63
+144,29,male,29.735,2,no,northwest,18157.876,Over,18-30,6131.58,12026.3,Train,Standard,0.0
+145,30,male,28.69,3,yes,northwest,20745.9891,Over,18-30,21896.02,-1150.03,Test,Elevated: smoker,14794.78
+146,29,female,38.83,3,no,southeast,5138.2567,Obese,18-30,7273.36,-2135.1,Train,Moderate: obese non-smoker,0.0
+147,46,male,30.495,3,yes,northwest,40720.55105,Obese,46-60,41855.76,-1135.21,Train,High: smoker & obese,30685.12
+148,51,female,37.73,1,no,southeast,9877.6077,Obese,46-60,11437.74,-1560.13,Train,Moderate: obese non-smoker,0.0
+149,53,female,37.43,1,no,northwest,10959.6947,Obese,46-60,12596.01,-1636.32,Train,Moderate: obese non-smoker,0.0
+150,19,male,28.4,1,no,southwest,1842.519,Over,18-30,2940.38,-1097.86,Train,Standard,0.0
+151,35,male,24.13,1,no,northwest,5125.2157,Normal,31-45,6574.23,-1449.01,Train,Standard,0.0
+152,48,male,29.7,0,no,southeast,7789.635,Over,46-60,8835.46,-1045.82,Train,Standard,0.0
+153,32,female,37.145,3,no,northeast,6334.34355,Obese,31-45,8720.34,-2386.0,Train,Moderate: obese non-smoker,0.0
+154,42,female,23.37,0,yes,northeast,19964.7463,Normal,31-45,20690.35,-725.6,Test,Elevated: smoker,12019.98
+155,40,female,25.46,1,no,northeast,7077.1894,Over,31-45,8900.93,-1823.74,Train,Standard,0.0
+156,44,male,39.52,0,no,northwest,6948.7008,Obese,31-45,8143.61,-1194.91,Train,Moderate: obese non-smoker,0.0
+157,48,male,24.42,0,yes,southeast,21223.6758,Normal,46-60,21446.99,-223.31,Train,Elevated: smoker,12567.64
+158,18,male,25.175,0,yes,northeast,15518.18025,Over,18-30,16574.27,-1056.09,Train,Elevated: smoker,12961.43
+159,30,male,35.53,0,yes,southeast,36950.2567,Obese,18-30,37733.95,-783.69,Train,High: smoker & obese,33311.27
+160,50,female,27.83,3,no,southeast,19749.38338,Over,46-60,12569.09,7180.29,Train,Standard,0.0
+161,42,female,26.6,0,yes,northwest,21348.706,Over,31-45,21914.7,-565.99,Train,Elevated: smoker,13704.68
+162,18,female,36.85,0,yes,southeast,36149.4835,Obese,18-30,37515.31,-1365.83,Test,High: smoker & obese,33999.75
+163,54,male,39.6,1,no,southwest,10450.552,Obese,46-60,11156.72,-706.17,Train,Moderate: obese non-smoker,0.0
+164,32,female,29.8,2,no,southwest,5152.134,Over,31-45,6302.19,-1150.06,Train,Standard,0.0
+165,37,male,29.64,0,no,northwest,5028.1466,Over,31-45,6201.15,-1173.0,Test,Standard,0.0
+166,47,male,28.215,4,no,northeast,10407.08585,Over,46-60,12543.19,-2136.1,Train,Standard,0.0
+167,20,female,37.0,5,no,southwest,4830.63,Obese,18-30,6981.24,-2150.61,Train,Moderate: obese non-smoker,0.0
+168,32,female,33.155,3,no,northwest,6128.79745,Obese,31-45,8320.01,-2191.21,Train,Moderate: obese non-smoker,0.0
+169,19,female,31.825,1,no,northwest,2719.27975,Obese,18-30,4876.13,-2156.85,Train,Moderate: obese non-smoker,0.0
+170,27,male,18.905,3,no,northeast,4827.90495,Normal,18-30,7109.31,-2281.41,Train,Standard,0.0
+171,63,male,41.47,0,no,southeast,13405.3903,Obese,61+,14660.08,-1254.69,Train,Moderate: obese non-smoker,0.0
+172,49,male,30.3,0,no,southwest,8116.68,Obese,46-60,8693.0,-576.32,Test,Moderate: obese non-smoker,0.0
+173,18,male,15.96,0,no,northeast,1694.7964,Under,18-30,3689.45,-1994.65,Train,Standard,0.0
+174,35,female,34.8,1,no,southwest,5246.047,Obese,31-45,6278.02,-1031.97,Test,Moderate: obese non-smoker,0.0
+175,24,female,33.345,0,no,northwest,2855.43755,Obese,18-30,4646.38,-1790.94,Train,Moderate: obese non-smoker,0.0
+176,63,female,37.7,0,yes,southwest,48824.45,Obese,61+,49196.36,-371.91,Train,High: smoker & obese,34443.09
+177,38,male,27.835,2,no,northwest,6455.86265,Over,31-45,8024.72,-1568.86,Train,Standard,0.0
+178,54,male,29.2,1,no,southwest,10436.096,Over,46-60,11067.46,-631.36,Train,Standard,0.0
+179,46,female,28.9,2,no,southwest,8823.279,Over,46-60,9840.81,-1017.53,Test,Standard,0.0
+180,41,female,33.155,3,no,northeast,8538.28845,Obese,31-45,10845.04,-2306.75,Train,Moderate: obese non-smoker,0.0
+181,58,male,28.595,0,no,northwest,11735.87905,Over,46-60,12922.57,-1186.69,Train,Standard,0.0
+182,18,female,38.28,0,no,southeast,1631.8212,Obese,18-30,3503.67,-1871.85,Train,Moderate: obese non-smoker,0.0
+183,22,male,19.95,3,no,northeast,4005.4225,Normal,18-30,6414.63,-2409.21,Test,Standard,0.0
+184,44,female,26.41,0,no,northwest,7419.4779,Over,31-45,8779.51,-1360.03,Train,Standard,0.0
+185,44,male,30.69,2,no,southeast,7731.4271,Obese,31-45,9340.17,-1608.74,Train,Moderate: obese non-smoker,0.0
+186,36,male,41.895,3,yes,northeast,43753.33705,Obese,31-45,45459.57,-1706.23,Train,High: smoker & obese,36631.11
+187,26,female,29.92,2,no,southeast,3981.9768,Over,18-30,5904.6,-1922.62,Train,Standard,0.0
+188,30,female,30.9,3,no,southwest,5325.651,Obese,18-30,6875.37,-1549.72,Train,Moderate: obese non-smoker,0.0
+189,41,female,32.2,1,no,southwest,6775.961,Obese,31-45,7765.38,-989.42,Train,Moderate: obese non-smoker,0.0
+190,29,female,32.11,2,no,northwest,4922.9159,Obese,18-30,6990.2,-2067.28,Train,Moderate: obese non-smoker,0.0
+191,61,male,31.57,0,no,southeast,12557.6053,Obese,61+,13873.03,-1315.42,Train,Moderate: obese non-smoker,0.0
+192,36,female,26.2,0,no,southwest,4883.866,Over,31-45,5614.13,-730.26,Train,Standard,0.0
+193,25,male,25.74,0,no,southeast,2137.6536,Over,18-30,3523.36,-1385.71,Train,Standard,0.0
+194,56,female,26.6,1,no,northwest,12044.342,Over,46-60,13635.87,-1591.53,Train,Standard,0.0
+195,18,male,34.43,0,no,southeast,1137.4697,Obese,18-30,2833.05,-1695.58,Train,Moderate: obese non-smoker,0.0
+196,19,male,30.59,0,no,northwest,1639.5631,Obese,18-30,3399.65,-1760.09,Train,Moderate: obese non-smoker,0.0
+197,39,female,32.8,0,no,southwest,5649.715,Obese,31-45,6455.96,-806.24,Train,Moderate: obese non-smoker,0.0
+198,45,female,28.6,2,no,southeast,8516.829,Over,31-45,10180.31,-1663.48,Train,Standard,0.0
+199,51,female,18.05,0,no,northwest,9644.2525,Under,46-60,11086.58,-1442.33,Train,Standard,0.0
+200,64,female,39.33,0,no,northeast,14901.5167,Obese,61+,16705.66,-1804.14,Train,Moderate: obese non-smoker,0.0
+201,19,female,32.11,0,no,northwest,2130.6759,Obese,18-30,4089.65,-1958.97,Train,Moderate: obese non-smoker,0.0
+202,48,female,32.23,1,no,southeast,8871.1517,Obese,46-60,10476.9,-1605.75,Test,Moderate: obese non-smoker,0.0
+203,60,female,24.035,0,no,northwest,13012.20865,Normal,46-60,14484.87,-1472.66,Train,Standard,0.0
+204,27,female,36.08,0,yes,southeast,37133.8982,Obese,18-30,38212.09,-1078.19,Test,High: smoker & obese,33598.14
+205,46,male,22.3,0,no,southwest,7147.105,Normal,46-60,7624.82,-477.72,Train,Standard,0.0
+206,28,female,28.88,1,no,northeast,4337.7352,Over,18-30,6321.77,-1984.03,Test,Standard,0.0
+207,59,male,26.4,0,no,southeast,11743.299,Over,46-60,12902.65,-1159.35,Train,Standard,0.0
+208,35,male,27.74,2,yes,northeast,20984.0936,Over,31-45,22061.11,-1077.02,Test,Elevated: smoker,14299.28
+209,63,female,31.8,0,no,southwest,13880.949,Obese,61+,14802.32,-921.37,Test,Moderate: obese non-smoker,0.0
+210,40,male,41.23,1,no,northeast,6610.1097,Obese,31-45,8242.92,-1632.81,Train,Moderate: obese non-smoker,0.0
+211,20,male,33.0,1,no,southwest,1980.07,Obese,18-30,3175.4,-1195.33,Train,Moderate: obese non-smoker,0.0
+212,40,male,30.875,4,no,northwest,8162.71625,Obese,31-45,10247.86,-2085.14,Train,Moderate: obese non-smoker,0.0
+213,24,male,28.5,2,no,northwest,3537.703,Over,18-30,5376.53,-1838.83,Train,Standard,0.0
+214,34,female,26.73,1,no,southeast,5002.7827,Over,31-45,6593.64,-1590.86,Test,Standard,0.0
+215,45,female,30.9,2,no,southwest,8520.026,Obese,31-45,9696.13,-1176.1,Train,Moderate: obese non-smoker,0.0
+216,41,female,37.1,2,no,southwest,7371.772,Obese,31-45,8508.76,-1136.99,Train,Moderate: obese non-smoker,0.0
+217,53,female,26.6,0,no,northwest,10355.641,Over,46-60,11726.2,-1370.56,Train,Standard,0.0
+218,27,male,23.1,0,no,southeast,2483.736,Normal,18-30,3843.5,-1359.76,Test,Standard,0.0
+219,26,female,29.92,1,no,southeast,3392.9768,Over,18-30,5120.49,-1727.51,Train,Standard,0.0
+220,24,female,23.21,0,no,southeast,25081.76784,Normal,18-30,4109.83,20971.94,Train,Standard,0.0
+221,34,female,33.7,1,no,southwest,5012.471,Obese,31-45,6070.64,-1058.17,Train,Moderate: obese non-smoker,0.0
+222,53,female,33.25,0,no,northeast,10564.8845,Obese,46-60,12280.15,-1715.27,Train,Moderate: obese non-smoker,0.0
+223,32,male,30.8,3,no,southwest,5253.524,Obese,31-45,6551.09,-1297.57,Train,Moderate: obese non-smoker,0.0
+224,19,male,34.8,0,yes,southwest,34779.615,Obese,18-30,35209.3,-429.69,Train,High: smoker & obese,32930.52
+225,42,male,24.64,0,yes,southeast,19515.5416,Normal,31-45,19760.98,-245.44,Train,Elevated: smoker,12682.39
+226,55,male,33.88,3,no,southeast,11987.1682,Obese,46-60,13788.48,-1801.31,Train,Moderate: obese non-smoker,0.0
+227,28,male,38.06,0,no,southeast,2689.4954,Obese,18-30,4055.85,-1366.35,Train,Moderate: obese non-smoker,0.0
+228,58,female,41.91,0,no,southeast,24227.33724,Obese,46-60,13245.15,10982.19,Train,Moderate: obese non-smoker,0.0
+229,41,female,31.635,1,no,northeast,7358.17565,Obese,31-45,9289.45,-1931.27,Train,Moderate: obese non-smoker,0.0
+230,47,male,25.46,2,no,northeast,9225.2564,Over,46-60,10997.87,-1772.61,Train,Standard,0.0
+231,42,female,36.195,1,no,northwest,7443.64305,Obese,31-45,9090.09,-1646.45,Train,Moderate: obese non-smoker,0.0
+232,59,female,27.83,3,no,southeast,14001.2867,Over,46-60,15945.74,-1944.45,Train,Standard,0.0
+233,19,female,17.8,0,no,southwest,1727.785,Under,18-30,2947.02,-1219.23,Train,Standard,0.0
+234,59,male,27.5,1,no,southwest,12333.828,Over,46-60,13036.83,-703.0,Train,Standard,0.0
+235,39,male,24.51,2,no,northwest,6710.1919,Normal,31-45,8300.62,-1590.43,Train,Standard,0.0
+236,40,female,22.22,2,yes,southeast,19444.2658,Normal,31-45,20253.57,-809.3,Train,Elevated: smoker,11420.17
+237,18,female,26.73,0,no,southeast,1615.7667,Over,18-30,3423.96,-1808.19,Train,Standard,0.0
+238,31,male,38.39,2,no,southeast,4463.2051,Obese,31-45,6151.93,-1688.72,Test,Moderate: obese non-smoker,0.0
+239,19,male,29.07,0,yes,northwest,17352.6803,Over,18-30,18229.54,-876.86,Train,Elevated: smoker,14992.98
+240,44,male,38.06,1,no,southeast,7152.6714,Obese,31-45,8494.78,-1342.11,Train,Moderate: obese non-smoker,0.0
+241,23,female,36.67,2,yes,northeast,38511.6283,Obese,18-30,40397.07,-1885.44,Train,High: smoker & obese,33905.87
+242,33,female,22.135,1,no,northeast,5354.07465,Normal,31-45,7301.83,-1947.76,Test,Standard,0.0
+243,55,female,26.8,1,no,southwest,35160.13457,Over,46-60,12165.23,22994.9,Train,Standard,0.0
+244,40,male,35.3,3,no,southwest,7196.867,Obese,31-45,8341.09,-1144.22,Train,Moderate: obese non-smoker,0.0
+245,63,female,27.74,0,yes,northeast,29523.1656,Over,61+,30478.99,-955.82,Train,Elevated: smoker,14299.28
+246,54,male,30.02,0,no,northwest,24476.47851,Obese,46-60,11538.12,12938.36,Train,Moderate: obese non-smoker,0.0
+247,60,female,38.06,0,no,southeast,12648.7034,Obese,46-60,14098.92,-1450.22,Train,Moderate: obese non-smoker,0.0
+248,24,male,35.86,0,no,southeast,1986.9334,Obese,18-30,3477.76,-1490.83,Train,Moderate: obese non-smoker,0.0
+249,19,male,20.9,1,no,southwest,1832.094,Normal,18-30,3002.73,-1170.64,Train,Standard,0.0
+250,29,male,28.975,1,no,northeast,4040.55825,Over,18-30,5787.28,-1746.72,Train,Standard,0.0
+251,18,male,17.29,2,yes,northeast,12829.4551,Under,18-30,14095.41,-1265.95,Train,Elevated: smoker,8848.79
+252,63,female,32.2,2,yes,southwest,47305.305,Obese,61+,47941.64,-636.33,Train,High: smoker & obese,31574.41
+253,54,male,34.21,2,yes,southeast,44260.7499,Obese,46-60,45249.22,-988.47,Train,High: smoker & obese,32622.79
+254,27,male,30.3,3,no,southwest,4260.744,Obese,18-30,5670.94,-1410.2,Train,Moderate: obese non-smoker,0.0
+255,50,male,31.825,0,yes,northeast,41097.16175,Obese,46-60,41914.03,-816.87,Train,High: smoker & obese,31378.82
+256,55,female,25.365,3,no,northeast,13047.33235,Over,46-60,15264.75,-2217.42,Train,Standard,0.0
+257,56,male,33.63,0,yes,northwest,43921.1837,Obese,46-60,44586.68,-665.5,Train,High: smoker & obese,32320.27
+258,38,female,40.15,0,no,southeast,5400.9805,Obese,31-45,6787.38,-1386.4,Train,Moderate: obese non-smoker,0.0
+259,51,male,24.415,4,no,northwest,11520.09985,Normal,46-60,13467.5,-1947.4,Test,Standard,0.0
+260,19,male,31.92,0,yes,northwest,33750.2918,Obese,18-30,34816.97,-1066.68,Train,High: smoker & obese,31428.37
+261,58,female,25.2,0,no,southwest,11837.16,Over,46-60,12567.56,-730.4,Test,Standard,0.0
+262,20,female,26.84,1,yes,southeast,17085.2676,Over,18-30,18224.16,-1138.89,Train,Elevated: smoker,13829.86
+263,52,male,24.32,3,yes,northeast,24869.8368,Normal,46-60,25984.54,-1114.7,Train,Elevated: smoker,12515.48
+264,19,male,36.955,0,yes,northwest,36219.40545,Obese,18-30,37401.25,-1181.84,Train,High: smoker & obese,34054.52
+265,53,female,38.06,3,no,southeast,20462.99766,Obese,46-60,13713.93,6749.07,Train,Moderate: obese non-smoker,0.0
+266,46,male,42.35,3,yes,southeast,46151.1245,Obese,46-60,47495.42,-1344.3,Train,High: smoker & obese,36868.43
+267,40,male,19.8,1,yes,southeast,17179.522,Normal,31-45,17524.72,-345.2,Train,Elevated: smoker,10157.95
+268,59,female,32.395,3,no,northeast,14590.63205,Obese,46-60,16962.1,-2371.47,Train,Moderate: obese non-smoker,0.0
+269,45,male,30.2,1,no,southwest,7441.053,Obese,31-45,8215.2,-774.15,Train,Moderate: obese non-smoker,0.0
+270,49,male,25.84,1,no,northeast,9282.4806,Over,46-60,10857.83,-1575.35,Test,Standard,0.0
+271,18,male,29.37,1,no,southeast,1719.4363,Over,18-30,3483.5,-1764.06,Test,Standard,0.0
+272,50,male,34.2,2,yes,southwest,42856.838,Obese,46-60,43181.9,-325.06,Train,High: smoker & obese,32617.57
+273,41,male,37.05,2,no,northwest,7265.7025,Obese,31-45,8892.41,-1626.71,Train,Moderate: obese non-smoker,0.0
+274,50,male,27.455,1,no,northeast,9617.66245,Over,46-60,11179.92,-1562.26,Train,Standard,0.0
+275,25,male,27.55,0,no,northwest,2523.1695,Over,18-30,3953.39,-1430.22,Train,Standard,0.0
+276,47,female,26.6,2,no,northeast,9715.841,Over,46-60,11691.02,-1975.18,Train,Standard,0.0
+277,19,male,20.615,2,no,northwest,2803.69785,Normal,18-30,4875.08,-2071.38,Train,Standard,0.0
+278,22,female,24.3,0,no,southwest,2150.469,Normal,18-30,3209.38,-1058.91,Train,Standard,0.0
+279,59,male,31.79,2,no,southeast,12928.7911,Obese,46-60,14601.8,-1673.01,Train,Moderate: obese non-smoker,0.0
+280,51,female,21.56,1,no,southeast,9855.1314,Normal,46-60,11396.44,-1541.31,Train,Standard,0.0
+281,40,female,28.12,1,yes,northeast,22331.5668,Over,31-45,23376.29,-1044.72,Train,Elevated: smoker,14497.48
+282,54,male,40.565,3,yes,northeast,48549.17835,Obese,46-60,50173.71,-1624.53,Train,High: smoker & obese,35937.41
+283,30,male,27.645,1,no,northeast,4237.12655,Over,18-30,5975.2,-1738.07,Train,Standard,0.0
+284,55,female,32.395,1,no,northeast,11879.10405,Obese,46-60,13813.81,-1934.71,Test,Moderate: obese non-smoker,0.0
+285,52,female,31.2,0,no,southwest,9625.92,Obese,46-60,10418.51,-792.59,Test,Moderate: obese non-smoker,0.0
+286,46,male,26.62,1,no,southeast,7742.1098,Over,46-60,9013.81,-1271.7,Train,Standard,0.0
+287,46,female,48.07,2,no,northeast,9432.9253,Obese,46-60,11376.53,-1943.6,Train,Moderate: obese non-smoker,0.0
+288,63,female,26.22,0,no,northwest,14256.1928,Over,61+,15758.85,-1502.66,Train,Standard,0.0
+289,59,female,36.765,1,yes,northeast,47896.79135,Obese,46-60,49312.96,-1416.17,Test,High: smoker & obese,33955.42
+290,52,male,26.4,3,no,southeast,25992.82104,Over,46-60,12573.18,13419.64,Train,Standard,0.0
+291,28,female,33.4,0,no,southwest,3172.018,Obese,18-30,4156.44,-984.42,Train,Moderate: obese non-smoker,0.0
+292,29,male,29.64,1,no,northeast,20277.80751,Over,18-30,5781.75,14496.06,Train,Standard,0.0
+293,25,male,45.54,2,yes,southeast,42112.2356,Obese,18-30,43634.97,-1522.73,Test,High: smoker & obese,38532.27
+294,22,female,28.82,0,no,southeast,2156.7518,Over,18-30,3812.59,-1655.84,Test,Standard,0.0
+295,25,male,26.8,3,no,southwest,3906.127,Over,18-30,5226.11,-1319.98,Train,Standard,0.0
+296,18,male,22.99,0,no,northeast,1704.5681,Normal,18-30,3631.0,-1926.43,Train,Standard,0.0
+297,19,male,27.7,0,yes,southwest,16297.846,Over,18-30,16440.5,-142.65,Train,Elevated: smoker,14278.42
+298,47,male,25.41,1,yes,southeast,21978.6769,Over,46-60,22419.59,-440.91,Train,Elevated: smoker,13084.0
+299,31,male,34.39,3,yes,northwest,38746.3551,Obese,31-45,40131.05,-1384.69,Train,High: smoker & obese,32716.67
+300,48,female,28.88,1,no,northwest,9249.4952,Over,46-60,10774.1,-1524.6,Train,Standard,0.0
+301,36,male,27.55,3,no,northeast,6746.7425,Over,31-45,8771.99,-2025.25,Train,Standard,0.0
+302,53,female,22.61,3,yes,northeast,24873.3849,Normal,46-60,26168.81,-1295.43,Train,Elevated: smoker,11623.58
+303,56,female,37.51,2,no,southeast,12265.5069,Obese,46-60,14059.93,-1794.42,Train,Moderate: obese non-smoker,0.0
+304,28,female,33.0,2,no,southeast,4349.462,Obese,18-30,6368.79,-2019.33,Test,Moderate: obese non-smoker,0.0
+305,57,female,38.0,2,no,southwest,12646.207,Obese,46-60,13806.12,-1159.91,Train,Moderate: obese non-smoker,0.0
+306,29,male,33.345,2,no,northwest,19442.3535,Obese,18-30,6277.3,13165.05,Train,Moderate: obese non-smoker,0.0
+307,28,female,27.5,2,no,southwest,20177.67113,Over,18-30,5598.0,14579.67,Train,Standard,0.0
+308,30,female,33.33,1,no,southeast,4151.0287,Obese,18-30,5927.72,-1776.69,Train,Moderate: obese non-smoker,0.0
+309,58,male,34.865,0,no,northeast,11944.59435,Obese,46-60,13479.67,-1535.08,Train,Moderate: obese non-smoker,0.0
+310,41,female,33.06,2,no,northwest,7749.1564,Obese,31-45,9628.22,-1879.06,Train,Moderate: obese non-smoker,0.0
+311,50,male,26.6,0,no,southwest,8444.474,Over,46-60,8883.55,-439.08,Train,Standard,0.0
+312,19,female,24.7,0,no,southwest,1737.376,Normal,18-30,2889.66,-1152.28,Train,Standard,0.0
+313,43,male,35.97,3,yes,southeast,42124.5153,Obese,31-45,43333.23,-1208.71,Test,High: smoker & obese,33540.76
+314,49,male,35.86,0,no,southeast,8124.4084,Obese,46-60,9287.56,-1163.15,Train,Moderate: obese non-smoker,0.0
+315,27,female,31.4,0,yes,southwest,34838.873,Obese,18-30,35169.23,-330.36,Train,High: smoker & obese,31157.15
+316,52,male,33.25,0,no,northeast,9722.7695,Obese,46-60,11218.2,-1495.43,Test,Moderate: obese non-smoker,0.0
+317,50,male,32.205,0,no,northwest,8835.26495,Obese,46-60,10098.55,-1263.29,Test,Moderate: obese non-smoker,0.0
+318,54,male,32.775,0,no,northeast,10435.06525,Obese,46-60,11948.71,-1513.64,Test,Moderate: obese non-smoker,0.0
+319,44,female,27.645,0,no,northwest,7421.19455,Over,31-45,8769.24,-1348.05,Train,Standard,0.0
+320,32,male,37.335,1,no,northeast,4667.60765,Obese,31-45,6447.89,-1780.28,Train,Moderate: obese non-smoker,0.0
+321,34,male,25.27,1,no,northwest,4894.7533,Over,31-45,6348.22,-1453.47,Train,Standard,0.0
+322,26,female,29.64,4,no,northeast,24671.66334,Over,18-30,8353.74,16317.92,Train,Standard,0.0
+323,34,male,30.8,0,yes,southwest,35491.64,Obese,31-45,35452.2,39.44,Test,High: smoker & obese,30844.2
+324,57,male,40.945,0,no,northeast,11566.30055,Obese,46-60,13030.14,-1463.84,Train,Moderate: obese non-smoker,0.0
+325,29,male,27.2,0,no,southwest,2866.091,Over,18-30,3498.55,-632.46,Train,Standard,0.0
+326,40,male,34.105,1,no,northeast,6600.20595,Obese,31-45,8302.15,-1701.94,Train,Moderate: obese non-smoker,0.0
+327,27,female,23.21,1,no,southeast,3561.8889,Normal,18-30,5329.34,-1767.45,Train,Standard,0.0
+328,45,male,36.48,2,yes,northwest,42760.5022,Obese,31-45,43839.74,-1079.24,Train,High: smoker & obese,33806.77
+329,64,female,33.8,1,yes,southwest,47928.03,Obese,61+,48425.33,-497.3,Train,High: smoker & obese,32408.94
+330,52,male,36.7,0,no,southwest,9144.565,Obese,46-60,9670.15,-525.58,Test,Moderate: obese non-smoker,0.0
+331,61,female,36.385,1,yes,northeast,48517.56315,Obese,61+,49955.54,-1437.98,Train,High: smoker & obese,33757.22
+332,52,male,27.36,0,yes,northwest,24393.6224,Over,46-60,24759.02,-365.4,Train,Elevated: smoker,14101.08
+333,61,female,31.16,0,no,northwest,13429.0354,Obese,61+,15024.15,-1595.11,Test,Moderate: obese non-smoker,0.0
+334,56,female,28.785,0,no,northeast,11658.37915,Over,46-60,13267.09,-1608.71,Train,Standard,0.0
+335,43,female,35.72,2,no,northeast,19144.57652,Obese,31-45,10591.65,8552.93,Train,Moderate: obese non-smoker,0.0
+336,64,male,34.5,0,no,southwest,13822.803,Obese,61+,14523.82,-701.02,Train,Moderate: obese non-smoker,0.0
+337,60,male,25.74,0,no,southeast,12142.5786,Over,46-60,13322.98,-1180.4,Train,Standard,0.0
+338,62,male,27.55,1,no,northwest,13937.6665,Over,61+,15390.63,-1452.96,Train,Standard,0.0
+339,50,male,32.3,1,yes,northeast,41919.097,Obese,46-60,42941.95,-1022.85,Train,High: smoker & obese,31626.57
+340,46,female,27.72,1,no,southeast,8232.6388,Over,46-60,9707.29,-1474.65,Test,Standard,0.0
+341,24,female,27.6,0,no,southwest,18955.22017,Over,18-30,3432.54,15522.68,Train,Standard,0.0
+342,62,male,30.02,0,no,northwest,13352.0998,Obese,61+,14761.71,-1409.61,Train,Moderate: obese non-smoker,0.0
+343,60,female,27.55,0,no,northeast,13217.0945,Over,46-60,14889.15,-1672.06,Train,Standard,0.0
+344,63,male,36.765,0,no,northeast,13981.85035,Obese,61+,15577.78,-1595.93,Train,Moderate: obese non-smoker,0.0
+345,49,female,41.47,4,no,southeast,10977.2063,Obese,46-60,13080.02,-2102.81,Train,Moderate: obese non-smoker,0.0
+346,34,female,29.26,3,no,southeast,6184.2994,Over,31-45,8140.84,-1956.54,Train,Standard,0.0
+347,33,male,35.75,2,no,southeast,4889.9995,Obese,31-45,6567.27,-1677.27,Train,Moderate: obese non-smoker,0.0
+348,46,male,33.345,1,no,northeast,8334.45755,Obese,46-60,10012.21,-1677.75,Train,Moderate: obese non-smoker,0.0
+349,36,female,29.92,1,no,southeast,5478.0368,Over,31-45,7008.1,-1530.06,Train,Standard,0.0
+350,19,male,27.835,0,no,northwest,1635.73365,Over,18-30,3246.83,-1611.1,Train,Standard,0.0
+351,57,female,23.18,0,no,northwest,11830.6072,Normal,46-60,13271.24,-1440.63,Test,Standard,0.0
+352,50,female,25.6,0,no,southwest,8932.084,Over,46-60,9594.5,-662.42,Test,Standard,0.0
+353,30,female,27.7,0,no,southwest,3554.203,Over,18-30,4373.89,-819.69,Train,Standard,0.0
+354,33,male,35.245,0,no,northeast,12404.8791,Obese,31-45,5881.81,6523.07,Train,Moderate: obese non-smoker,0.0
+355,18,female,38.28,0,no,southeast,14133.03775,Obese,18-30,3503.67,10629.37,Train,Moderate: obese non-smoker,0.0
+356,46,male,27.6,0,no,southwest,24603.04837,Over,46-60,7580.76,17022.29,Train,Standard,0.0
+357,46,male,43.89,3,no,southeast,8944.1151,Obese,46-60,10614.19,-1670.07,Train,Moderate: obese non-smoker,0.0
+358,47,male,29.83,3,no,northwest,9620.3307,Over,46-60,11312.15,-1691.82,Test,Standard,0.0
+359,23,male,41.91,0,no,southeast,1837.2819,Obese,18-30,3298.19,-1460.91,Train,Moderate: obese non-smoker,0.0
+360,18,female,20.79,0,no,southeast,1607.5101,Normal,18-30,3473.35,-1865.84,Train,Standard,0.0
+361,48,female,32.3,2,no,northeast,10043.249,Obese,46-60,12139.02,-2095.77,Train,Moderate: obese non-smoker,0.0
+362,35,male,30.5,1,no,southwest,4751.07,Obese,31-45,5611.13,-860.06,Train,Moderate: obese non-smoker,0.0
+363,19,female,21.7,0,yes,southwest,13844.506,Normal,18-30,14063.55,-219.04,Train,Elevated: smoker,11148.95
+364,21,female,26.4,1,no,southwest,2597.779,Over,18-30,3862.64,-1264.86,Train,Standard,0.0
+365,21,female,21.89,2,no,southeast,3180.5101,Normal,18-30,5325.04,-2144.53,Test,Standard,0.0
+366,49,female,30.78,1,no,northeast,9778.3472,Obese,46-60,11695.13,-1916.78,Train,Moderate: obese non-smoker,0.0
+367,56,female,32.3,3,no,northeast,13430.265,Obese,46-60,15765.95,-2335.69,Train,Moderate: obese non-smoker,0.0
+368,42,female,24.985,2,no,northwest,8017.06115,Normal,31-45,9791.67,-1774.61,Train,Standard,0.0
+369,44,male,32.015,2,no,northwest,8116.26885,Obese,31-45,9774.24,-1657.97,Train,Moderate: obese non-smoker,0.0
+370,18,male,30.4,3,no,northeast,3481.868,Obese,18-30,6097.48,-2615.61,Train,Moderate: obese non-smoker,0.0
+371,61,female,21.09,0,no,northwest,13415.0381,Normal,61+,14932.14,-1517.1,Test,Standard,0.0
+372,57,female,22.23,0,no,northeast,12029.2867,Normal,46-60,13712.63,-1683.34,Train,Standard,0.0
+373,42,female,33.155,1,no,northeast,7639.41745,Obese,31-45,9548.86,-1909.44,Train,Moderate: obese non-smoker,0.0
+374,26,male,32.9,2,yes,southwest,36085.219,Obese,18-30,36651.66,-566.44,Train,High: smoker & obese,31939.52
+375,20,male,33.33,0,no,southeast,1391.5287,Obese,18-30,3029.33,-1637.8,Train,Moderate: obese non-smoker,0.0
+376,23,female,28.31,0,yes,northwest,18033.9679,Over,18-30,18979.82,-945.85,Train,Elevated: smoker,14596.58
+377,39,female,24.89,3,yes,northeast,21659.9301,Normal,31-45,23030.49,-1370.56,Train,Elevated: smoker,12812.78
+378,24,male,40.15,0,yes,southeast,38126.2465,Obese,18-30,39163.05,-1036.8,Test,High: smoker & obese,35720.96
+379,64,female,30.115,3,no,northwest,16455.70785,Obese,61+,18701.13,-2245.42,Train,Moderate: obese non-smoker,0.0
+380,62,male,31.46,1,no,southeast,27000.98473,Obese,61+,15088.77,11912.21,Train,Moderate: obese non-smoker,0.0
+381,27,female,17.955,2,yes,northeast,15006.57945,Under,18-30,16231.36,-1224.78,Train,Elevated: smoker,9195.64
+382,55,male,30.685,0,yes,northeast,42303.69215,Obese,46-60,43125.5,-821.81,Train,High: smoker & obese,30784.22
+383,55,male,33.0,0,no,southeast,20781.48892,Obese,46-60,11443.45,9338.04,Train,Moderate: obese non-smoker,0.0
+384,35,female,43.34,2,no,southeast,5846.9176,Obese,31-45,7631.92,-1785.0,Test,Moderate: obese non-smoker,0.0
+385,44,male,22.135,2,no,northeast,8302.53565,Normal,31-45,10114.15,-1811.61,Train,Standard,0.0
+386,19,male,34.4,0,no,southwest,1261.859,Obese,18-30,2282.11,-1020.25,Train,Moderate: obese non-smoker,0.0
+387,58,female,39.05,0,no,southeast,11856.4115,Obese,46-60,13268.93,-1412.52,Train,Moderate: obese non-smoker,0.0
+388,50,male,25.365,2,no,northwest,30284.64294,Over,46-60,11547.92,18736.72,Train,Standard,0.0
+389,26,female,22.61,0,no,northwest,3176.8159,Normal,18-30,4842.23,-1665.41,Train,Standard,0.0
+390,24,female,30.21,3,no,northwest,4618.0799,Obese,18-30,7024.79,-2406.71,Train,Moderate: obese non-smoker,0.0
+391,48,male,35.625,4,no,northeast,10736.87075,Obese,46-60,12976.97,-2240.1,Train,Moderate: obese non-smoker,0.0
+392,19,female,37.43,0,no,northwest,2138.0707,Obese,18-30,4045.42,-1907.35,Train,Moderate: obese non-smoker,0.0
+393,48,male,31.445,1,no,northeast,8964.06055,Obese,46-60,10659.38,-1695.32,Train,Moderate: obese non-smoker,0.0
+394,49,male,31.35,1,no,northeast,9290.1395,Obese,46-60,10987.75,-1697.61,Train,Moderate: obese non-smoker,0.0
+395,46,female,32.3,2,no,northeast,9411.005,Obese,46-60,11507.64,-2096.64,Train,Moderate: obese non-smoker,0.0
+396,46,male,19.855,0,no,northwest,7526.70645,Normal,46-60,8731.01,-1204.3,Train,Standard,0.0
+397,43,female,34.4,3,no,southwest,8522.003,Obese,31-45,9867.37,-1345.37,Train,Moderate: obese non-smoker,0.0
+398,21,male,31.02,0,no,southeast,16586.49771,Obese,18-30,3154.0,13432.5,Train,Moderate: obese non-smoker,0.0
+399,64,male,25.6,2,no,southwest,14988.432,Over,61+,15990.31,-1001.88,Train,Standard,0.0
+400,18,female,38.17,0,no,southeast,1631.6683,Obese,18-30,3504.58,-1872.91,Train,Moderate: obese non-smoker,0.0
+401,51,female,20.6,0,no,southwest,9264.797,Normal,46-60,9979.52,-714.72,Train,Standard,0.0
+402,47,male,47.52,1,no,southeast,8083.9198,Obese,46-60,9327.5,-1243.58,Train,Moderate: obese non-smoker,0.0
+403,64,female,32.965,0,no,northwest,14692.66935,Obese,61+,16325.08,-1632.41,Train,Moderate: obese non-smoker,0.0
+404,49,male,32.3,3,no,northwest,10269.46,Obese,46-60,12114.59,-1845.13,Test,Moderate: obese non-smoker,0.0
+405,31,male,20.4,0,no,southwest,3260.199,Normal,31-45,3916.75,-656.55,Train,Standard,0.0
+406,52,female,38.38,2,no,northeast,11396.9002,Obese,46-60,13446.41,-2049.51,Test,Moderate: obese non-smoker,0.0
+407,33,female,24.31,0,no,southeast,4185.0979,Normal,31-45,5621.05,-1435.95,Train,Standard,0.0
+408,47,female,23.6,1,no,southwest,8539.671,Normal,46-60,9412.48,-872.81,Train,Standard,0.0
+409,38,male,21.12,3,no,southeast,6652.5288,Normal,31-45,8419.58,-1767.05,Train,Standard,0.0
+410,32,male,30.03,1,no,southeast,4074.4537,Obese,31-45,5630.05,-1555.6,Train,Moderate: obese non-smoker,0.0
+411,19,male,17.48,0,no,northwest,1621.3402,Under,18-30,3332.92,-1711.58,Train,Standard,0.0
+412,44,female,20.235,1,yes,northeast,19594.80965,Normal,31-45,20433.3,-838.49,Train,Elevated: smoker,10384.84
+413,26,female,17.195,2,yes,northeast,14455.64405,Under,18-30,15688.22,-1232.58,Test,Elevated: smoker,8799.24
+414,25,male,23.9,5,no,southwest,5080.096,Normal,18-30,6818.45,-1738.35,Train,Standard,0.0
+415,19,female,35.15,0,no,northwest,2134.9015,Obese,18-30,4064.37,-1929.47,Train,Moderate: obese non-smoker,0.0
+416,43,female,35.64,1,no,southeast,7345.7266,Obese,31-45,8929.61,-1583.88,Train,Moderate: obese non-smoker,0.0
+417,52,male,34.1,0,no,southeast,9140.951,Obese,46-60,10332.55,-1191.6,Train,Moderate: obese non-smoker,0.0
+418,36,female,22.6,2,yes,southwest,18608.262,Normal,31-45,18830.66,-222.4,Train,Elevated: smoker,11618.37
+419,64,male,39.16,1,no,southeast,14418.2804,Obese,61+,15909.98,-1491.7,Train,Moderate: obese non-smoker,0.0
+420,63,female,26.98,0,yes,northwest,28950.4692,Over,61+,29655.41,-704.94,Train,Elevated: smoker,13902.88
+421,64,male,33.88,0,yes,southeast,46889.2612,Obese,61+,47620.43,-731.17,Train,High: smoker & obese,32450.66
+422,61,male,35.86,0,yes,southeast,46599.1084,Obese,61+,47320.75,-721.64,Train,High: smoker & obese,33483.39
+423,40,male,32.775,1,yes,northeast,39125.33225,Obese,31-45,40187.53,-1062.2,Test,High: smoker & obese,31874.32
+424,25,male,30.59,0,no,northeast,2727.3951,Obese,18-30,4537.35,-1809.95,Train,Moderate: obese non-smoker,0.0
+425,48,male,30.2,2,no,southwest,8968.33,Obese,46-60,9934.48,-966.15,Train,Moderate: obese non-smoker,0.0
+426,45,male,24.31,5,no,southeast,9788.8659,Normal,31-45,11865.69,-2076.82,Test,Standard,0.0
+427,38,female,27.265,1,no,northeast,6555.07035,Over,31-45,8381.47,-1826.4,Train,Standard,0.0
+428,18,female,29.165,0,no,northeast,7323.734819,Over,18-30,4282.3,3041.43,Train,Standard,0.0
+429,21,female,16.815,1,no,northeast,3167.45585,Under,18-30,5461.69,-2294.23,Train,Standard,0.0
+430,27,female,30.4,3,no,northwest,18804.7524,Obese,18-30,7458.61,11346.14,Train,Moderate: obese non-smoker,0.0
+431,19,male,33.1,0,no,southwest,23082.95533,Obese,18-30,2292.92,20790.04,Train,Moderate: obese non-smoker,0.0
+432,29,female,20.235,2,no,northwest,4906.40965,Normal,18-30,6913.19,-2006.78,Train,Standard,0.0
+433,42,male,26.9,0,no,southwest,5969.723,Over,31-45,6419.02,-449.3,Test,Standard,0.0
+434,60,female,30.5,0,no,southwest,12638.195,Obese,46-60,13520.99,-882.8,Train,Moderate: obese non-smoker,0.0
+435,31,male,28.595,1,no,northwest,4243.59005,Over,31-45,5718.6,-1475.01,Test,Standard,0.0
+436,60,male,33.11,3,no,southeast,13919.8229,Obese,46-60,15789.79,-1869.97,Train,Moderate: obese non-smoker,0.0
+437,22,male,31.73,0,no,northeast,2254.7967,Obese,18-30,4140.07,-1885.27,Train,Moderate: obese non-smoker,0.0
+438,35,male,28.9,3,no,southwest,5926.846,Over,31-45,7016.94,-1090.09,Train,Standard,0.0
+439,52,female,46.75,5,no,southeast,12592.5345,Obese,46-60,14850.6,-2258.07,Test,Moderate: obese non-smoker,0.0
+440,26,male,29.45,0,no,northeast,2897.3235,Over,18-30,4516.22,-1618.9,Train,Standard,0.0
+441,31,female,32.68,1,no,northwest,4738.2682,Obese,31-45,6563.0,-1824.73,Test,Moderate: obese non-smoker,0.0
+442,33,female,33.5,0,yes,southwest,37079.372,Obese,31-45,37332.05,-252.68,Train,High: smoker & obese,32252.47
+443,18,male,43.01,0,no,southeast,1149.3959,Obese,18-30,2761.71,-1612.31,Train,Moderate: obese non-smoker,0.0
+444,59,female,36.52,1,no,southeast,28287.89766,Obese,46-60,14480.99,13806.91,Test,Moderate: obese non-smoker,0.0
+445,56,male,26.695,1,yes,northwest,26109.32905,Over,46-60,26686.68,-577.35,Test,Elevated: smoker,13754.23
+446,45,female,33.1,0,no,southwest,7345.084,Obese,31-45,8109.61,-764.53,Train,Moderate: obese non-smoker,0.0
+447,60,male,29.64,0,no,northeast,12730.9996,Over,46-60,14169.14,-1438.14,Train,Standard,0.0
+448,56,female,25.65,0,no,northwest,11454.0215,Over,46-60,12859.65,-1405.63,Train,Standard,0.0
+449,40,female,29.6,0,no,southwest,5910.944,Over,31-45,6563.03,-652.09,Train,Standard,0.0
+450,35,male,38.6,1,no,southwest,4762.329,Obese,31-45,5543.79,-781.46,Train,Moderate: obese non-smoker,0.0
+451,39,male,29.6,4,no,southwest,7512.267,Over,31-45,8740.67,-1228.4,Train,Standard,0.0
+452,30,male,24.13,1,no,northwest,4032.2407,Normal,18-30,5570.92,-1538.68,Train,Standard,0.0
+453,24,male,23.4,0,no,southwest,1969.614,Normal,18-30,2764.83,-795.22,Train,Standard,0.0
+454,20,male,29.735,0,no,northwest,1769.53165,Over,18-30,3328.56,-1559.03,Train,Standard,0.0
+455,32,male,46.53,2,no,southeast,4686.3887,Obese,31-45,6276.98,-1590.59,Train,Moderate: obese non-smoker,0.0
+456,59,male,37.4,0,no,southwest,21797.0004,Obese,46-60,12346.14,9450.86,Test,Moderate: obese non-smoker,0.0
+457,55,female,30.14,2,no,southeast,11881.9696,Obese,46-60,13738.09,-1856.12,Train,Moderate: obese non-smoker,0.0
+458,57,female,30.495,0,no,northwest,11840.77505,Obese,46-60,13386.15,-1545.37,Train,Moderate: obese non-smoker,0.0
+459,56,male,39.6,0,no,southwest,10601.412,Obese,46-60,11130.91,-529.5,Train,Moderate: obese non-smoker,0.0
+460,40,female,33.0,3,no,southeast,7682.67,Obese,31-45,9703.63,-2020.96,Train,Moderate: obese non-smoker,0.0
+461,49,female,36.63,3,no,southeast,10381.4787,Obese,46-60,12336.14,-1954.66,Train,Moderate: obese non-smoker,0.0
+462,42,male,30.0,0,yes,southwest,22144.032,Obese,31-45,36995.92,-14851.89,Train,High: smoker & obese,30426.94
+463,62,female,38.095,2,no,northeast,15230.32405,Obese,61+,17398.94,-2168.62,Train,Moderate: obese non-smoker,0.0
+464,56,male,25.935,0,no,northeast,11165.41765,Over,46-60,12588.15,-1422.73,Train,Standard,0.0
+465,19,male,25.175,0,no,northwest,1632.03625,Over,18-30,3268.94,-1636.9,Test,Standard,0.0
+466,30,female,28.38,1,yes,southeast,19521.9682,Over,18-30,20426.23,-904.26,Train,Elevated: smoker,14633.09
+467,60,female,28.7,1,no,southwest,13224.693,Over,46-60,14144.34,-919.65,Train,Standard,0.0
+468,56,female,33.82,2,no,northwest,12643.3778,Obese,46-60,14535.69,-1892.31,Train,Moderate: obese non-smoker,0.0
+469,28,female,24.32,1,no,northeast,23288.9284,Normal,18-30,6359.68,16929.25,Train,Standard,0.0
+470,18,female,24.09,1,no,southeast,2201.0971,Normal,18-30,4230.03,-2028.93,Train,Standard,0.0
+471,27,male,32.67,0,no,southeast,2497.0383,Obese,18-30,3939.67,-1442.63,Train,Moderate: obese non-smoker,0.0
+472,18,female,30.115,0,no,northeast,2203.47185,Obese,18-30,4450.13,-2246.66,Train,Moderate: obese non-smoker,0.0
+473,19,female,29.8,0,no,southwest,1744.465,Over,18-30,2847.25,-1102.79,Train,Standard,0.0
+474,47,female,33.345,0,no,northeast,20878.78443,Obese,46-60,10242.44,10636.34,Train,Moderate: obese non-smoker,0.0
+475,54,male,25.1,3,yes,southwest,25382.297,Over,46-60,25592.09,-209.79,Train,Elevated: smoker,12922.31
+476,61,male,28.31,1,yes,northwest,28868.6639,Over,61+,29550.18,-681.52,Train,Elevated: smoker,14596.58
+477,24,male,28.5,0,yes,northeast,35147.52848,Over,18-30,18937.47,16210.06,Train,Elevated: smoker,14695.68
+478,25,male,35.625,0,no,northwest,2534.39375,Obese,18-30,4061.99,-1527.6,Train,Moderate: obese non-smoker,0.0
+479,21,male,36.85,0,no,southeast,1534.3045,Obese,18-30,3105.53,-1571.23,Test,Moderate: obese non-smoker,0.0
+480,23,male,32.56,0,no,southeast,1824.2854,Obese,18-30,3375.93,-1551.64,Train,Moderate: obese non-smoker,0.0
+481,63,male,41.325,3,no,northwest,15555.18875,Obese,61+,17458.72,-1903.53,Test,Moderate: obese non-smoker,0.0
+482,49,male,37.51,2,no,southeast,9304.7019,Obese,46-60,10842.08,-1537.38,Test,Moderate: obese non-smoker,0.0
+483,18,female,31.35,0,no,southeast,1622.1885,Obese,18-30,3561.29,-1939.1,Train,Moderate: obese non-smoker,0.0
+484,51,female,39.5,1,no,southwest,9880.068,Obese,46-60,10782.23,-902.16,Train,Moderate: obese non-smoker,0.0
+485,48,male,34.3,3,no,southwest,9563.029,Obese,46-60,10684.51,-1121.48,Train,Moderate: obese non-smoker,0.0
+486,31,female,31.065,0,no,northeast,4347.02335,Obese,31-45,6225.81,-1878.79,Train,Moderate: obese non-smoker,0.0
+487,54,female,21.47,3,no,northwest,12475.3513,Normal,46-60,14488.45,-2013.1,Test,Standard,0.0
+488,19,male,28.7,0,no,southwest,1253.936,Over,18-30,2153.77,-899.83,Test,Standard,0.0
+489,44,female,38.06,0,yes,southeast,48885.13561,Obese,31-45,43044.16,5840.98,Train,High: smoker & obese,34630.86
+490,53,male,31.16,1,no,northwest,10461.9794,Obese,46-60,11945.51,-1483.53,Train,Moderate: obese non-smoker,0.0
+491,19,female,32.9,0,no,southwest,1748.774,Obese,18-30,2997.21,-1248.44,Test,Moderate: obese non-smoker,0.0
+492,61,female,25.08,0,no,southeast,24513.09126,Over,61+,14453.88,10059.21,Train,Standard,0.0
+493,18,female,25.08,0,no,northeast,2196.4732,Over,18-30,4316.26,-2119.79,Test,Standard,0.0
+494,61,male,43.4,0,no,southwest,12574.049,Obese,61+,13133.89,-559.84,Train,Moderate: obese non-smoker,0.0
+495,21,male,25.7,4,yes,southwest,17942.106,Over,18-30,18753.44,-811.33,Test,Elevated: smoker,13235.26
+496,20,male,27.93,0,no,northeast,1967.0227,Over,18-30,3777.07,-1810.05,Test,Standard,0.0
+497,31,female,23.6,2,no,southwest,4931.647,Normal,31-45,6161.01,-1229.36,Test,Standard,0.0
+498,45,male,28.7,2,no,southwest,8027.968,Over,31-45,8836.06,-808.09,Train,Standard,0.0
+499,44,female,23.98,2,no,southeast,8211.1002,Normal,31-45,9922.86,-1711.76,Train,Standard,0.0
+500,62,female,39.2,0,no,southwest,13470.86,Obese,61+,14302.15,-831.29,Train,Moderate: obese non-smoker,0.0
+501,29,male,34.4,0,yes,southwest,36197.699,Obese,18-30,36336.31,-138.61,Train,High: smoker & obese,32721.89
+502,43,male,26.03,0,no,northeast,6837.3687,Over,31-45,8225.61,-1388.24,Train,Standard,0.0
+503,51,male,23.21,1,yes,southeast,22218.1149,Normal,46-60,22616.62,-398.51,Train,Elevated: smoker,11936.53
+504,19,male,30.25,0,yes,southeast,32548.3405,Obese,18-30,33514.73,-966.39,Test,High: smoker & obese,30557.34
+505,38,female,28.93,1,no,southeast,5974.3847,Over,31-45,7489.05,-1514.67,Test,Standard,0.0
+506,37,male,30.875,3,no,northwest,6796.86325,Obese,31-45,8718.97,-1922.11,Train,Moderate: obese non-smoker,0.0
+507,22,male,31.35,1,no,northwest,2643.2685,Obese,18-30,4493.85,-1850.58,Train,Moderate: obese non-smoker,0.0
+508,21,male,23.75,2,no,northwest,3077.0955,Normal,18-30,5052.02,-1974.92,Train,Standard,0.0
+509,24,female,25.27,0,no,northeast,3044.2133,Over,18-30,4971.28,-1927.07,Test,Standard,0.0
+510,57,female,28.7,0,no,southwest,11455.28,Over,46-60,12139.48,-684.2,Train,Standard,0.0
+511,56,male,32.11,1,no,northeast,11763.0009,Obese,46-60,13496.66,-1733.66,Train,Moderate: obese non-smoker,0.0
+512,27,male,33.66,0,no,southeast,2498.4144,Obese,18-30,3931.44,-1433.03,Train,Moderate: obese non-smoker,0.0
+513,51,male,22.42,0,no,northeast,9361.3268,Normal,46-60,10781.12,-1419.79,Train,Standard,0.0
+514,19,male,30.4,0,no,southwest,1256.299,Obese,18-30,2315.37,-1059.07,Test,Moderate: obese non-smoker,0.0
+515,39,male,28.3,1,yes,southwest,21082.16,Over,31-45,20990.49,91.67,Train,Elevated: smoker,14591.36
+516,58,male,35.7,0,no,southwest,11362.755,Obese,46-60,11953.36,-590.61,Train,Moderate: obese non-smoker,0.0
+517,20,male,35.31,1,no,southeast,27724.28875,Obese,18-30,3796.98,23927.31,Train,Moderate: obese non-smoker,0.0
+518,45,male,30.495,2,no,northwest,8413.46305,Obese,31-45,10082.73,-1669.27,Train,Moderate: obese non-smoker,0.0
+519,35,female,31.0,1,no,southwest,5240.765,Obese,31-45,6309.61,-1068.84,Test,Moderate: obese non-smoker,0.0
+520,31,male,30.875,0,no,northeast,3857.75925,Obese,31-45,5524.76,-1667.0,Train,Moderate: obese non-smoker,0.0
+521,50,female,27.36,0,no,northeast,25656.57526,Over,46-60,11099.23,14557.35,Train,Standard,0.0
+522,32,female,44.22,0,no,southeast,3994.1778,Obese,31-45,5430.59,-1436.41,Train,Moderate: obese non-smoker,0.0
+523,51,female,33.915,0,no,northeast,9866.30485,Obese,46-60,11563.92,-1697.62,Train,Moderate: obese non-smoker,0.0
+524,38,female,37.73,0,no,southeast,5397.6167,Obese,31-45,6807.5,-1409.88,Train,Moderate: obese non-smoker,0.0
+525,42,male,26.07,1,yes,southeast,38245.59327,Over,31-45,21279.07,16966.52,Train,Elevated: smoker,13428.24
+526,18,female,33.88,0,no,southeast,11482.63485,Obese,18-30,3540.25,7942.38,Train,Moderate: obese non-smoker,0.0
+527,19,female,30.59,2,no,northwest,24059.68019,Obese,18-30,5670.52,18389.16,Train,Moderate: obese non-smoker,0.0
+528,51,female,25.8,1,no,southwest,9861.025,Over,46-60,10720.4,-859.38,Test,Standard,0.0
+529,46,male,39.425,1,no,northeast,8342.90875,Obese,46-60,9961.66,-1618.75,Train,Moderate: obese non-smoker,0.0
+530,18,male,25.46,0,no,northeast,1708.0014,Over,18-30,3610.47,-1902.47,Train,Standard,0.0
+531,57,male,42.13,1,yes,southeast,48675.5177,Obese,46-60,49679.51,-1003.99,Train,High: smoker & obese,36753.68
+532,62,female,31.73,0,no,northeast,14043.4767,Obese,61+,15883.62,-1840.14,Train,Moderate: obese non-smoker,0.0
+533,59,male,29.7,2,no,southeast,12925.886,Over,46-60,14443.45,-1517.56,Train,Standard,0.0
+534,37,male,36.19,0,no,southeast,19214.70553,Obese,31-45,5877.35,13337.36,Train,Moderate: obese non-smoker,0.0
+535,64,male,40.48,0,no,southeast,13831.1152,Obese,61+,15114.89,-1283.77,Train,Moderate: obese non-smoker,0.0
+536,38,male,28.025,1,no,northeast,6067.12675,Over,31-45,7672.52,-1605.39,Train,Standard,0.0
+537,33,female,38.9,3,no,southwest,5972.378,Obese,31-45,7387.04,-1414.66,Train,Moderate: obese non-smoker,0.0
+538,46,female,30.2,2,no,southwest,8825.086,Obese,46-60,10005.74,-1180.65,Test,Moderate: obese non-smoker,0.0
+539,46,female,28.05,1,no,southeast,8233.0975,Over,46-60,9704.55,-1471.45,Train,Standard,0.0
+540,53,male,31.35,0,no,southeast,27346.04207,Obese,46-60,10714.73,16631.31,Train,Moderate: obese non-smoker,0.0
+541,34,female,38.0,3,no,southwest,6196.448,Obese,31-45,7603.12,-1406.67,Train,Moderate: obese non-smoker,0.0
+542,20,female,31.79,2,no,southeast,3056.3881,Obese,18-30,5312.99,-2256.6,Train,Moderate: obese non-smoker,0.0
+543,63,female,36.3,0,no,southeast,13887.204,Obese,61+,15405.7,-1518.5,Train,Moderate: obese non-smoker,0.0
+544,54,female,47.41,0,yes,southeast,63770.42801,Obese,46-60,51158.71,12611.72,Train,High: smoker & obese,39507.62
+545,54,male,30.21,0,no,northwest,10231.4999,Obese,46-60,11536.54,-1305.04,Train,Moderate: obese non-smoker,0.0
+546,49,male,25.84,2,yes,northwest,23807.2406,Over,46-60,24516.73,-709.49,Train,Elevated: smoker,13308.28
+547,28,male,35.435,0,no,northeast,3268.84665,Obese,18-30,4956.26,-1687.41,Train,Moderate: obese non-smoker,0.0
+548,54,female,46.7,2,no,southwest,11538.421,Obese,46-60,12584.44,-1046.02,Train,Moderate: obese non-smoker,0.0
+549,25,female,28.595,0,no,northeast,3213.62205,Over,18-30,5080.83,-1867.21,Train,Standard,0.0
+550,43,female,46.2,0,yes,southeast,45863.205,Obese,31-45,46934.21,-1071.0,Train,High: smoker & obese,38876.51
+551,63,male,30.8,0,no,southwest,13390.559,Obese,61+,14108.0,-717.44,Train,Moderate: obese non-smoker,0.0
+552,32,female,28.93,0,no,southeast,3972.9247,Over,31-45,5381.98,-1409.06,Train,Standard,0.0
+553,62,male,21.4,0,no,southwest,12957.118,Normal,61+,13571.77,-614.65,Train,Standard,0.0
+554,52,female,31.73,2,no,northwest,11187.6567,Obese,46-60,13068.2,-1880.54,Train,Moderate: obese non-smoker,0.0
+555,25,female,41.325,0,no,northeast,17878.90068,Obese,18-30,5150.73,12728.17,Train,Moderate: obese non-smoker,0.0
+556,28,male,23.8,2,no,southwest,3847.674,Normal,18-30,4926.12,-1078.45,Train,Standard,0.0
+557,46,male,33.44,1,no,northeast,8334.5896,Obese,46-60,10011.42,-1676.83,Train,Moderate: obese non-smoker,0.0
+558,34,male,34.21,0,no,southeast,3935.1799,Obese,31-45,5220.43,-1285.25,Train,Moderate: obese non-smoker,0.0
+559,35,female,34.105,3,yes,northwest,39983.42595,Obese,31-45,41505.92,-1522.49,Train,High: smoker & obese,32568.02
+560,19,male,35.53,0,no,northwest,1646.4297,Obese,18-30,3358.58,-1712.15,Train,Moderate: obese non-smoker,0.0
+561,46,female,19.95,2,no,northwest,9193.8385,Normal,46-60,11001.09,-1807.25,Train,Standard,0.0
+562,54,female,32.68,0,no,northeast,10923.9332,Obese,46-60,12652.14,-1728.21,Train,Moderate: obese non-smoker,0.0
+563,27,male,30.5,0,no,southwest,2494.022,Obese,18-30,3316.92,-822.9,Train,Moderate: obese non-smoker,0.0
+564,50,male,44.77,1,no,southeast,9058.7303,Obese,46-60,10333.12,-1274.39,Train,Moderate: obese non-smoker,0.0
+565,18,female,32.12,2,no,southeast,2801.2588,Obese,18-30,5123.12,-2321.86,Train,Moderate: obese non-smoker,0.0
+566,19,female,30.495,0,no,northwest,2128.43105,Obese,18-30,4103.08,-1974.65,Train,Moderate: obese non-smoker,0.0
+567,38,female,40.565,1,no,northwest,6373.55735,Obese,31-45,8013.13,-1639.57,Train,Moderate: obese non-smoker,0.0
+568,41,male,30.59,2,no,northwest,7256.7231,Obese,31-45,8946.12,-1689.4,Train,Moderate: obese non-smoker,0.0
+569,49,female,31.9,5,no,southwest,11552.904,Obese,46-60,13302.91,-1750.01,Test,Moderate: obese non-smoker,0.0
+570,48,male,40.565,2,yes,northwest,45702.02235,Obese,46-60,46871.59,-1169.57,Test,High: smoker & obese,35937.41
+571,31,female,29.1,0,no,southwest,3761.292,Over,31-45,4547.05,-785.76,Test,Standard,0.0
+572,18,female,37.29,1,no,southeast,2219.4451,Obese,18-30,4296.02,-2076.57,Train,Moderate: obese non-smoker,0.0
+573,30,female,43.12,2,no,southeast,4753.6368,Obese,18-30,6630.44,-1876.8,Train,Moderate: obese non-smoker,0.0
+574,62,female,36.86,1,no,northeast,31620.00106,Obese,61+,16625.09,14994.91,Train,Moderate: obese non-smoker,0.0
+575,57,female,34.295,2,no,northeast,13224.05705,Obese,46-60,15356.29,-2132.23,Test,Moderate: obese non-smoker,0.0
+576,58,female,27.17,0,no,northwest,12222.8983,Over,46-60,13637.05,-1414.15,Test,Standard,0.0
+577,22,male,26.84,0,no,southeast,1664.9996,Over,18-30,3126.42,-1461.42,Test,Standard,0.0
+578,31,female,38.095,1,yes,northeast,58571.07448,Obese,31-45,41600.6,16970.47,Train,High: smoker & obese,34649.12
+579,52,male,30.2,1,no,southwest,9724.53,Obese,46-60,10508.3,-783.77,Train,Moderate: obese non-smoker,0.0
+580,25,female,23.465,0,no,northeast,3206.49135,Normal,18-30,5123.48,-1916.99,Train,Standard,0.0
+581,59,male,25.46,1,no,northeast,12913.9924,Over,46-60,14573.16,-1659.17,Train,Standard,0.0
+582,39,male,45.43,2,no,southeast,6356.2707,Obese,31-45,7857.34,-1501.07,Train,Moderate: obese non-smoker,0.0
+583,32,female,23.65,1,no,southeast,17626.23951,Normal,31-45,6209.99,11416.25,Test,Standard,0.0
+584,19,male,20.7,0,no,southwest,1242.816,Normal,18-30,2220.28,-977.46,Train,Standard,0.0
+585,33,female,28.27,1,no,southeast,4779.6023,Over,31-45,6372.24,-1592.64,Train,Standard,0.0
+586,21,male,20.235,3,no,northeast,3861.20965,Normal,18-30,6298.86,-2437.65,Train,Standard,0.0
+587,34,female,30.21,1,yes,northwest,43943.8761,Obese,31-45,37721.99,6221.89,Train,High: smoker & obese,30536.47
+588,61,female,35.91,0,no,northeast,13635.6379,Obese,61+,15418.16,-1782.52,Train,Moderate: obese non-smoker,0.0
+589,38,female,30.69,1,no,southeast,5976.8311,Obese,31-45,7650.15,-1673.32,Test,Moderate: obese non-smoker,0.0
+590,58,female,29.0,0,no,southwest,11842.442,Over,46-60,12535.97,-693.53,Test,Standard,0.0
+591,47,male,19.57,1,no,northwest,8428.0693,Normal,46-60,9829.22,-1401.15,Train,Standard,0.0
+592,20,male,31.13,2,no,southeast,2566.4707,Obese,18-30,4615.85,-2049.38,Test,Moderate: obese non-smoker,0.0
+593,21,female,21.85,1,yes,northeast,15359.1045,Normal,18-30,16647.02,-1287.92,Test,Elevated: smoker,11227.18
+594,41,male,40.26,0,no,southeast,5709.1644,Obese,31-45,6852.41,-1143.25,Train,Moderate: obese non-smoker,0.0
+595,46,female,33.725,1,no,northeast,8823.98575,Obese,46-60,10711.68,-1887.69,Test,Moderate: obese non-smoker,0.0
+596,42,female,29.48,2,no,southeast,7640.3092,Over,31-45,9309.22,-1668.91,Train,Standard,0.0
+597,34,female,33.25,1,no,northeast,5594.8455,Obese,31-45,7593.74,-1998.89,Train,Moderate: obese non-smoker,0.0
+598,43,male,32.6,2,no,southwest,7441.501,Obese,31-45,8395.59,-954.09,Train,Moderate: obese non-smoker,0.0
+599,52,female,37.525,2,no,northwest,33471.97189,Obese,46-60,13020.02,20451.95,Train,Moderate: obese non-smoker,0.0
+600,18,female,39.16,0,no,southeast,1633.0444,Obese,18-30,3496.35,-1863.31,Train,Moderate: obese non-smoker,0.0
+601,51,male,31.635,0,no,northwest,9174.13565,Obese,46-60,10446.74,-1272.6,Train,Moderate: obese non-smoker,0.0
+602,56,female,25.3,0,no,southwest,11070.535,Over,46-60,11776.7,-706.17,Train,Standard,0.0
+603,64,female,39.05,3,no,southeast,16085.1275,Obese,61+,18181.76,-2096.63,Test,Moderate: obese non-smoker,0.0
+604,19,female,28.31,0,yes,northwest,17468.9839,Over,18-30,18542.09,-1073.11,Train,Elevated: smoker,14596.58
+605,51,female,34.1,0,no,southeast,9283.562,Obese,46-60,10683.8,-1400.24,Train,Moderate: obese non-smoker,0.0
+606,27,female,25.175,0,no,northeast,3558.62025,Over,18-30,5407.46,-1848.84,Train,Standard,0.0
+607,59,female,23.655,0,yes,northwest,25678.77845,Normal,46-60,26241.82,-563.04,Train,Elevated: smoker,12168.63
+608,28,male,26.98,2,no,northeast,4435.0942,Over,18-30,6419.05,-1983.96,Train,Standard,0.0
+609,30,male,37.8,2,yes,southwest,39241.442,Obese,18-30,39826.51,-585.07,Train,High: smoker & obese,34495.25
+610,47,female,29.37,1,no,southeast,8547.6913,Over,46-60,10005.3,-1457.61,Train,Standard,0.0
+611,38,female,34.8,2,no,southwest,6571.544,Obese,31-45,7759.31,-1187.77,Test,Moderate: obese non-smoker,0.0
+612,18,female,33.155,0,no,northeast,2207.69745,Obese,18-30,4424.86,-2217.16,Train,Moderate: obese non-smoker,0.0
+613,34,female,19.0,3,no,northeast,6753.038,Normal,31-45,9104.72,-2351.68,Train,Standard,0.0
+614,20,female,33.0,0,no,southeast,1880.07,Obese,18-30,3734.7,-1854.63,Test,Moderate: obese non-smoker,0.0
+615,47,female,36.63,1,yes,southeast,42969.8527,Obese,46-60,44005.67,-1035.82,Train,High: smoker & obese,33885.0
+616,56,female,28.595,0,no,northeast,11658.11505,Over,46-60,13268.67,-1610.55,Train,Standard,0.0
+617,49,male,25.6,2,yes,southwest,23306.547,Over,46-60,23307.68,-1.13,Test,Elevated: smoker,13183.1
+618,19,female,33.11,0,yes,southeast,34439.8559,Obese,18-30,35685.3,-1245.44,Train,High: smoker & obese,32049.05
+619,55,female,37.1,0,no,southwest,10713.644,Obese,46-60,11471.21,-757.57,Train,Moderate: obese non-smoker,0.0
+620,30,male,31.4,1,no,southwest,3659.346,Obese,18-30,4600.35,-941.0,Train,Moderate: obese non-smoker,0.0
+621,37,male,34.1,4,yes,southwest,40182.246,Obese,31-45,40955.82,-773.57,Train,High: smoker & obese,32565.41
+622,49,female,21.3,1,no,southwest,9182.17,Normal,46-60,10078.84,-896.67,Train,Standard,0.0
+623,18,male,33.535,0,yes,northeast,34617.84065,Obese,18-30,35989.79,-1371.95,Train,High: smoker & obese,32270.72
+624,59,male,28.785,0,no,northwest,12129.61415,Over,46-60,13327.9,-1198.29,Train,Standard,0.0
+625,29,female,26.03,0,no,northwest,3736.4647,Over,18-30,5296.78,-1560.32,Test,Standard,0.0
+626,36,male,28.88,3,no,northeast,6748.5912,Over,31-45,8760.93,-2012.34,Train,Standard,0.0
+627,33,male,42.46,1,no,southeast,11326.71487,Obese,31-45,5727.37,5599.34,Train,Moderate: obese non-smoker,0.0
+628,58,male,38.0,0,no,southwest,11365.952,Obese,46-60,11934.24,-568.29,Train,Moderate: obese non-smoker,0.0
+629,44,female,38.95,0,yes,northwest,42983.4585,Obese,31-45,43946.05,-962.59,Train,High: smoker & obese,35095.07
+630,53,male,36.1,1,no,southwest,10085.846,Obese,46-60,10818.57,-732.72,Test,Moderate: obese non-smoker,0.0
+631,24,male,29.3,0,no,southwest,1977.815,Over,18-30,2715.78,-737.97,Train,Standard,0.0
+632,29,female,35.53,0,no,southeast,3366.6697,Obese,18-30,4948.45,-1581.78,Train,Moderate: obese non-smoker,0.0
+633,40,male,22.705,2,no,northeast,7173.35995,Normal,31-45,9005.32,-1831.96,Test,Standard,0.0
+634,51,male,39.7,1,no,southwest,9391.346,Obese,46-60,10077.94,-686.59,Train,Moderate: obese non-smoker,0.0
+635,64,male,38.19,0,no,northeast,14410.9321,Obese,61+,16012.51,-1601.58,Train,Moderate: obese non-smoker,0.0
+636,19,female,24.51,1,no,northwest,2709.1119,Normal,18-30,4761.22,-2052.11,Test,Standard,0.0
+637,35,female,38.095,2,no,northeast,24915.04626,Obese,31-45,8554.11,16360.94,Train,Moderate: obese non-smoker,0.0
+638,39,male,26.41,0,yes,northeast,20149.3229,Over,31-45,20755.67,-606.35,Train,Elevated: smoker,13605.58
+639,56,male,33.66,4,no,southeast,12949.1554,Obese,46-60,14957.54,-2008.38,Test,Moderate: obese non-smoker,0.0
+640,33,male,42.4,5,no,southwest,6666.243,Obese,31-45,8223.54,-1557.3,Train,Moderate: obese non-smoker,0.0
+641,42,male,28.31,3,yes,northwest,32787.45859,Over,31-45,24442.09,8345.37,Train,Elevated: smoker,14596.58
+642,61,male,33.915,0,no,northeast,13143.86485,Obese,61+,14732.11,-1588.25,Train,Moderate: obese non-smoker,0.0
+643,23,female,34.96,3,no,northwest,4466.6214,Obese,18-30,6856.04,-2389.42,Train,Moderate: obese non-smoker,0.0
+644,43,male,35.31,2,no,southeast,18806.14547,Obese,31-45,9013.84,9792.31,Train,Moderate: obese non-smoker,0.0
+645,48,male,30.78,3,no,northeast,10141.1362,Obese,46-60,12233.14,-2092.0,Train,Moderate: obese non-smoker,0.0
+646,39,male,26.22,1,no,northwest,6123.5688,Over,31-45,7502.29,-1378.72,Train,Standard,0.0
+647,40,female,23.37,3,no,northeast,8252.2843,Normal,31-45,10486.54,-2234.26,Train,Standard,0.0
+648,18,male,28.5,0,no,northeast,1712.227,Over,18-30,3585.19,-1872.96,Train,Standard,0.0
+649,58,female,32.965,0,no,northeast,12430.95335,Obese,46-60,14198.1,-1767.15,Train,Moderate: obese non-smoker,0.0
+650,49,female,42.68,2,no,southeast,9800.8882,Obese,46-60,11501.73,-1700.84,Test,Moderate: obese non-smoker,0.0
+651,53,female,39.6,1,no,southeast,10579.711,Obese,46-60,12132.89,-1553.18,Train,Moderate: obese non-smoker,0.0
+652,48,female,31.13,0,no,southeast,8280.6227,Obese,46-60,9701.93,-1421.31,Train,Moderate: obese non-smoker,0.0
+653,45,female,36.3,2,no,southeast,8527.532,Obese,31-45,10292.02,-1764.49,Train,Moderate: obese non-smoker,0.0
+654,59,female,35.2,0,no,southeast,12244.531,Obese,46-60,13707.85,-1463.32,Test,Moderate: obese non-smoker,0.0
+655,52,female,25.3,2,yes,southeast,24667.419,Over,46-60,25527.48,-860.06,Test,Elevated: smoker,13026.63
+656,26,female,42.4,1,no,southwest,3410.324,Obese,18-30,4551.68,-1141.36,Train,Moderate: obese non-smoker,0.0
+657,27,male,33.155,2,no,northwest,4058.71245,Obese,18-30,5948.95,-1890.24,Train,Moderate: obese non-smoker,0.0
+658,48,female,35.91,1,no,northeast,26392.26029,Obese,46-60,11324.89,15067.37,Train,Moderate: obese non-smoker,0.0
+659,57,female,28.785,4,no,northeast,14394.39815,Over,46-60,16794.6,-2400.2,Train,Standard,0.0
+660,37,male,46.53,3,no,southeast,6435.6237,Obese,31-45,8143.73,-1708.11,Train,Moderate: obese non-smoker,0.0
+661,57,female,23.98,1,no,southeast,22192.43711,Normal,46-60,13603.62,8588.82,Train,Standard,0.0
+662,32,female,31.54,1,no,northeast,5148.5526,Obese,31-45,7198.71,-2050.16,Train,Moderate: obese non-smoker,0.0
+663,18,male,33.66,0,no,southeast,1136.3994,Obese,18-30,2839.45,-1703.05,Train,Moderate: obese non-smoker,0.0
+664,64,female,22.99,0,yes,southeast,27037.9141,Normal,61+,27608.98,-571.07,Train,Elevated: smoker,11821.78
+665,43,male,38.06,2,yes,southeast,42560.4304,Obese,31-45,43621.84,-1061.41,Train,High: smoker & obese,34630.86
+666,49,male,28.7,1,no,southwest,8703.456,Over,46-60,9314.69,-611.23,Train,Standard,0.0
+667,40,female,32.775,2,yes,northwest,40003.33225,Obese,31-45,41240.78,-1237.45,Train,High: smoker & obese,31874.32
+668,62,male,32.015,0,yes,northeast,45710.20785,Obese,61+,46656.54,-946.33,Test,High: smoker & obese,31477.92
+669,40,female,29.81,1,no,southeast,6500.2359,Over,31-45,7986.18,-1485.94,Train,Standard,0.0
+670,30,male,31.57,3,no,southeast,4837.5823,Obese,18-30,6807.95,-1970.37,Train,Moderate: obese non-smoker,0.0
+671,29,female,31.16,0,no,northeast,3943.5954,Obese,18-30,5863.36,-1919.76,Train,Moderate: obese non-smoker,0.0
+672,36,male,29.7,0,no,southeast,4399.731,Over,31-45,5523.18,-1123.45,Train,Standard,0.0
+673,41,female,31.02,0,no,southeast,6185.3208,Obese,31-45,7631.86,-1446.54,Train,Moderate: obese non-smoker,0.0
+674,44,female,43.89,2,yes,southeast,46200.9851,Obese,31-45,47604.72,-1403.73,Train,High: smoker & obese,37671.66
+675,45,male,21.375,0,no,northwest,7222.78625,Normal,31-45,8414.59,-1191.8,Train,Standard,0.0
+676,55,female,40.81,3,no,southeast,12485.8009,Obese,46-60,14433.5,-1947.7,Test,Moderate: obese non-smoker,0.0
+677,60,male,31.35,3,yes,northwest,46130.5265,Obese,46-60,47380.58,-1250.05,Test,High: smoker & obese,31131.07
+678,56,male,36.1,3,no,southwest,12363.547,Obese,46-60,13512.35,-1148.8,Train,Moderate: obese non-smoker,0.0
+679,49,female,23.18,2,no,northwest,10156.7832,Normal,46-60,11933.2,-1776.42,Train,Standard,0.0
+680,21,female,17.4,1,no,southwest,2585.269,Under,18-30,3937.46,-1352.19,Train,Standard,0.0
+681,19,male,20.3,0,no,southwest,1242.26,Normal,18-30,2223.6,-981.34,Train,Standard,0.0
+682,39,male,35.3,2,yes,southwest,40103.89,Obese,31-45,40492.08,-388.19,Train,High: smoker & obese,33191.31
+683,53,male,24.32,0,no,northwest,9863.4718,Normal,46-60,11042.53,-1179.06,Train,Standard,0.0
+684,33,female,18.5,1,no,southwest,4766.022,Normal,31-45,5812.68,-1046.66,Test,Standard,0.0
+685,53,male,26.41,2,no,northeast,11244.3769,Over,46-60,13026.88,-1782.5,Train,Standard,0.0
+686,42,male,26.125,2,no,northeast,7729.64575,Over,31-45,9513.06,-1783.41,Train,Standard,0.0
+687,40,male,41.69,0,no,southeast,5438.7491,Obese,31-45,6576.4,-1137.65,Train,Moderate: obese non-smoker,0.0
+688,47,female,24.1,1,no,southwest,26236.57997,Normal,46-60,9408.32,16828.26,Train,Standard,0.0
+689,27,male,31.13,1,yes,southeast,34806.4677,Obese,18-30,35752.91,-946.44,Train,High: smoker & obese,31016.33
+690,21,male,27.36,0,no,northeast,2104.1134,Over,18-30,3887.27,-1783.16,Train,Standard,0.0
+691,47,male,36.2,1,no,southwest,8068.185,Obese,46-60,8780.83,-712.64,Train,Moderate: obese non-smoker,0.0
+692,20,male,32.395,1,no,northwest,2362.22905,Obese,18-30,4266.3,-1904.07,Test,Moderate: obese non-smoker,0.0
+693,24,male,23.655,0,no,northwest,2352.96845,Normal,18-30,3848.58,-1495.61,Train,Standard,0.0
+694,27,female,34.8,1,no,southwest,3577.999,Obese,18-30,4767.92,-1189.92,Test,Moderate: obese non-smoker,0.0
+695,26,female,40.185,0,no,northwest,3201.24515,Obese,18-30,4871.84,-1670.59,Test,Moderate: obese non-smoker,0.0
+696,53,female,32.3,2,no,northeast,29186.48236,Obese,46-60,13856.28,15330.2,Train,Moderate: obese non-smoker,0.0
+697,41,male,35.75,1,yes,southeast,40273.6455,Obese,31-45,41100.04,-826.39,Train,High: smoker & obese,33426.02
+698,56,male,33.725,0,no,northwest,10976.24575,Obese,46-60,12265.62,-1289.37,Train,Moderate: obese non-smoker,0.0
+699,23,female,39.27,2,no,southeast,3500.6123,Obese,18-30,5591.01,-2090.4,Train,Moderate: obese non-smoker,0.0
+700,21,female,34.87,0,no,southeast,2020.5523,Obese,18-30,3824.62,-1804.07,Train,Moderate: obese non-smoker,0.0
+701,50,female,44.745,0,no,northeast,9541.69555,Obese,46-60,11130.43,-1588.73,Test,Moderate: obese non-smoker,0.0
+702,53,male,41.47,0,no,southeast,9504.3103,Obese,46-60,10630.6,-1126.29,Test,Moderate: obese non-smoker,0.0
+703,34,female,26.41,1,no,northwest,5385.3379,Over,31-45,7041.38,-1656.04,Test,Standard,0.0
+704,47,female,29.545,1,no,northwest,8930.93455,Over,46-60,10448.92,-1517.99,Test,Standard,0.0
+705,33,female,32.9,2,no,southwest,5375.038,Obese,31-45,6652.81,-1277.77,Test,Moderate: obese non-smoker,0.0
+706,51,female,38.06,0,yes,southeast,44400.4064,Obese,46-60,45281.74,-881.33,Test,High: smoker & obese,34630.86
+707,49,male,28.69,3,no,northwest,10264.4421,Over,46-60,11968.87,-1704.43,Train,Standard,0.0
+708,31,female,30.495,3,no,northeast,6113.23105,Obese,31-45,8582.9,-2469.67,Train,Moderate: obese non-smoker,0.0
+709,36,female,27.74,0,no,northeast,5469.0066,Over,31-45,7120.69,-1651.68,Train,Standard,0.0
+710,18,male,35.2,1,no,southeast,1727.54,Obese,18-30,3610.76,-1883.22,Train,Moderate: obese non-smoker,0.0
+711,50,female,23.54,2,no,southeast,10107.2206,Normal,46-60,11820.64,-1713.42,Train,Standard,0.0
+712,43,female,30.685,2,no,northwest,8310.83915,Obese,31-45,10200.01,-1889.17,Train,Moderate: obese non-smoker,0.0
+713,20,male,40.47,0,no,northeast,1984.4533,Obese,18-30,3848.54,-1864.09,Train,Moderate: obese non-smoker,0.0
+714,24,female,22.6,0,no,southwest,2457.502,Normal,18-30,3474.11,-1016.61,Test,Standard,0.0
+715,60,male,28.9,0,no,southwest,12146.971,Over,46-60,12655.93,-508.96,Test,Standard,0.0
+716,49,female,22.61,1,no,northwest,9566.9909,Normal,46-60,11153.82,-1586.83,Train,Standard,0.0
+717,60,male,24.32,1,no,northwest,13112.6048,Normal,46-60,14563.99,-1451.39,Train,Standard,0.0
+718,51,female,36.67,2,no,northwest,10848.1343,Obese,46-60,12675.75,-1827.62,Test,Moderate: obese non-smoker,0.0
+719,58,female,33.44,0,no,northwest,12231.6136,Obese,46-60,13760.65,-1529.04,Train,Moderate: obese non-smoker,0.0
+720,51,female,40.66,0,no,northeast,9875.6804,Obese,46-60,11507.84,-1632.16,Train,Moderate: obese non-smoker,0.0
+721,53,male,36.6,3,no,southwest,11264.541,Obese,46-60,12382.65,-1118.11,Train,Moderate: obese non-smoker,0.0
+722,62,male,37.4,0,no,southwest,12979.358,Obese,61+,13614.49,-635.13,Train,Moderate: obese non-smoker,0.0
+723,19,male,35.4,0,no,southwest,1263.249,Obese,18-30,2273.8,-1010.55,Train,Moderate: obese non-smoker,0.0
+724,50,female,27.075,1,no,northeast,10106.13425,Over,46-60,11885.72,-1779.59,Train,Standard,0.0
+725,30,female,39.05,3,yes,southeast,40932.4295,Obese,18-30,42595.62,-1663.19,Test,High: smoker & obese,35147.22
+726,41,male,28.405,1,no,northwest,6664.68595,Over,31-45,8004.44,-1339.75,Train,Standard,0.0
+727,29,female,21.755,1,yes,northeast,16657.71745,Normal,18-30,17727.57,-1069.85,Train,Elevated: smoker,11177.63
+728,18,female,40.28,0,no,northeast,2217.6012,Obese,18-30,4365.62,-2148.02,Train,Moderate: obese non-smoker,0.0
+729,41,female,36.08,1,no,southeast,6781.3542,Obese,31-45,8373.91,-1592.56,Train,Moderate: obese non-smoker,0.0
+730,35,male,24.42,3,yes,southeast,19361.9988,Normal,31-45,20262.61,-900.61,Train,Elevated: smoker,12567.64
+731,53,male,21.4,1,no,southwest,10065.413,Normal,46-60,10765.05,-699.64,Train,Standard,0.0
+732,24,female,30.1,3,no,southwest,4234.927,Obese,18-30,5939.84,-1704.91,Train,Moderate: obese non-smoker,0.0
+733,48,female,27.265,1,no,northeast,9447.25035,Over,46-60,11221.03,-1773.78,Train,Standard,0.0
+734,59,female,32.1,3,no,southwest,14007.222,Obese,46-60,15445.19,-1437.97,Train,Moderate: obese non-smoker,0.0
+735,49,female,34.77,1,no,northwest,9583.8933,Obese,46-60,11228.45,-1644.56,Train,Moderate: obese non-smoker,0.0
+736,37,female,38.39,0,yes,southeast,40419.0191,Obese,31-45,41364.67,-945.65,Train,High: smoker & obese,34802.98
+737,26,male,23.7,2,no,southwest,3484.331,Normal,18-30,4612.9,-1128.57,Test,Standard,0.0
+738,23,male,31.73,3,yes,northeast,36189.1017,Obese,18-30,37943.03,-1753.93,Train,High: smoker & obese,31329.27
+739,29,male,35.5,2,yes,southwest,44585.45587,Obese,18-30,38469.14,6116.32,Train,High: smoker & obese,33295.62
+740,45,male,24.035,2,no,northeast,8604.48365,Normal,31-45,10394.21,-1789.73,Train,Standard,0.0
+741,27,male,29.15,0,yes,southeast,18246.4955,Over,18-30,18827.91,-581.41,Train,Elevated: smoker,15034.7
+742,53,male,34.105,0,yes,northeast,43254.41795,Obese,46-60,44138.43,-884.01,Test,High: smoker & obese,32568.02
+743,31,female,26.62,0,no,southeast,3757.8448,Over,31-45,5208.45,-1450.61,Train,Standard,0.0
+744,50,male,26.41,0,no,northwest,8827.2099,Over,46-60,9971.0,-1143.79,Train,Standard,0.0
+745,50,female,30.115,1,no,northwest,9910.35985,Obese,46-60,11602.67,-1692.31,Train,Moderate: obese non-smoker,0.0
+746,34,male,27.0,2,no,southwest,11737.84884,Over,31-45,6032.09,5705.76,Train,Standard,0.0
+747,19,male,21.755,0,no,northwest,1627.28245,Normal,18-30,3297.37,-1670.09,Train,Standard,0.0
+748,47,female,36.0,1,no,southwest,8556.907,Obese,46-60,9485.12,-928.21,Train,Moderate: obese non-smoker,0.0
+749,28,male,30.875,0,no,northwest,3062.50825,Obese,18-30,4560.67,-1498.16,Test,Moderate: obese non-smoker,0.0
+750,37,female,26.4,0,yes,southeast,19539.243,Over,31-45,20086.01,-546.77,Train,Elevated: smoker,13600.37
+751,21,male,28.975,0,no,northwest,1906.35825,Over,18-30,3440.35,-1533.99,Train,Standard,0.0
+752,64,male,37.905,0,no,northwest,14210.53595,Obese,61+,15581.38,-1370.84,Train,Moderate: obese non-smoker,0.0
+753,58,female,22.77,0,no,southeast,11833.7823,Normal,46-60,13228.55,-1394.77,Train,Standard,0.0
+754,24,male,33.63,4,no,northeast,17128.42608,Obese,18-30,7511.34,9617.09,Train,Moderate: obese non-smoker,0.0
+755,31,male,27.645,2,no,northeast,5031.26955,Over,31-45,6944.11,-1912.84,Train,Standard,0.0
+756,39,female,22.8,3,no,northeast,7985.815,Normal,31-45,10235.08,-2249.27,Train,Standard,0.0
+757,47,female,27.83,0,yes,southeast,23065.4207,Over,46-60,23580.2,-514.78,Train,Elevated: smoker,14346.22
+758,30,male,37.43,3,no,northeast,5428.7277,Obese,18-30,7637.81,-2209.08,Train,Moderate: obese non-smoker,0.0
+759,18,male,38.17,0,yes,southeast,36307.7983,Obese,18-30,37490.19,-1182.39,Train,High: smoker & obese,34688.23
+760,22,female,34.58,2,no,northeast,3925.7582,Obese,18-30,6387.25,-2461.49,Train,Moderate: obese non-smoker,0.0
+761,23,male,35.2,1,no,southwest,2416.955,Obese,18-30,3497.31,-1080.36,Train,Moderate: obese non-smoker,0.0
+762,33,male,27.1,1,yes,southwest,19040.876,Over,31-45,19004.02,36.86,Train,Elevated: smoker,13965.47
+763,27,male,26.03,0,no,northeast,3070.8087,Over,18-30,4697.72,-1626.91,Train,Standard,0.0
+764,45,female,25.175,2,no,northeast,9095.06825,Over,31-45,11087.36,-1992.29,Train,Standard,0.0
+765,57,female,31.825,0,no,northwest,11842.62375,Obese,46-60,13375.1,-1532.48,Test,Moderate: obese non-smoker,0.0
+766,47,male,32.3,1,no,southwest,8062.764,Obese,46-60,8813.25,-750.49,Train,Moderate: obese non-smoker,0.0
+767,42,female,29.0,1,no,southwest,7050.642,Over,31-45,7888.31,-837.67,Train,Standard,0.0
+768,64,female,39.7,0,no,southwest,14319.031,Obese,61+,15183.22,-864.19,Train,Moderate: obese non-smoker,0.0
+769,38,female,19.475,2,no,northwest,6933.24225,Normal,31-45,8796.86,-1863.62,Train,Standard,0.0
+770,61,male,36.1,3,no,southwest,27941.28758,Obese,61+,15546.93,12394.36,Train,Moderate: obese non-smoker,0.0
+771,53,female,26.7,2,no,southwest,11150.78,Over,46-60,12207.74,-1056.96,Train,Standard,0.0
+772,44,female,36.48,0,no,northeast,12797.20962,Obese,31-45,9305.02,3492.19,Test,Moderate: obese non-smoker,0.0
+773,19,female,28.88,0,yes,northwest,17748.5062,Over,18-30,18834.65,-1086.14,Train,Elevated: smoker,14893.88
+774,41,male,34.2,2,no,northwest,7261.741,Obese,31-45,8916.11,-1654.37,Train,Moderate: obese non-smoker,0.0
+775,51,male,33.33,3,no,southeast,10560.4917,Obese,46-60,12339.92,-1779.43,Train,Moderate: obese non-smoker,0.0
+776,40,male,32.3,2,no,northwest,6986.697,Obese,31-45,8667.78,-1681.08,Train,Moderate: obese non-smoker,0.0
+777,45,male,39.805,0,no,northeast,7448.40395,Obese,31-45,8870.6,-1422.2,Train,Moderate: obese non-smoker,0.0
+778,35,male,34.32,3,no,southeast,5934.3798,Obese,31-45,7788.39,-1854.01,Train,Moderate: obese non-smoker,0.0
+779,53,male,28.88,0,no,northwest,9869.8102,Over,46-60,11004.62,-1134.81,Train,Standard,0.0
+780,30,male,24.4,3,yes,southwest,18259.216,Normal,18-30,18608.25,-349.03,Train,Elevated: smoker,12557.21
+781,18,male,41.14,0,no,southeast,1146.7966,Obese,18-30,2777.26,-1630.46,Train,Moderate: obese non-smoker,0.0
+782,51,male,35.97,1,no,southeast,9386.1613,Obese,46-60,10749.73,-1363.57,Test,Moderate: obese non-smoker,0.0
+783,50,female,27.6,1,yes,southwest,24520.264,Over,46-60,24588.24,-67.98,Test,Elevated: smoker,14226.26
+784,31,female,29.26,1,no,southeast,4350.5144,Over,31-45,5970.62,-1620.11,Train,Standard,0.0
+785,35,female,27.7,3,no,southwest,6414.178,Over,31-45,7729.55,-1315.37,Train,Standard,0.0
+786,60,male,36.955,0,no,northeast,12741.16745,Obese,46-60,14284.06,-1542.89,Train,Moderate: obese non-smoker,0.0
+787,21,male,36.86,0,no,northwest,1917.3184,Obese,18-30,3550.53,-1633.21,Train,Moderate: obese non-smoker,0.0
+788,29,male,22.515,3,no,northeast,5209.57885,Normal,18-30,7409.22,-2199.64,Test,Standard,0.0
+789,62,female,29.92,0,no,southeast,13457.9608,Over,61+,14844.36,-1386.4,Train,Standard,0.0
+790,39,female,41.8,0,no,southeast,5662.225,Obese,31-45,7021.92,-1359.69,Train,Moderate: obese non-smoker,0.0
+791,19,male,27.6,0,no,southwest,1252.407,Over,18-30,2162.91,-910.5,Train,Standard,0.0
+792,22,female,23.18,0,no,northeast,2731.9122,Normal,18-30,4738.06,-2006.15,Train,Standard,0.0
+793,53,male,20.9,0,yes,southeast,21195.818,Normal,46-60,21357.56,-161.74,Train,Elevated: smoker,10731.69
+794,39,female,31.92,2,no,northwest,7209.4918,Obese,31-45,9117.38,-1907.89,Train,Moderate: obese non-smoker,0.0
+795,27,male,28.5,0,yes,northwest,18310.742,Over,18-30,18939.37,-628.63,Test,Elevated: smoker,14695.68
+796,30,male,44.22,2,no,southeast,4266.1658,Obese,18-30,5918.67,-1652.5,Train,Moderate: obese non-smoker,0.0
+797,30,female,22.895,1,no,northeast,4719.52405,Normal,18-30,6717.32,-1997.8,Test,Standard,0.0
+798,58,female,33.1,0,no,southwest,11848.141,Obese,46-60,12677.61,-829.47,Train,Moderate: obese non-smoker,0.0
+799,33,male,24.795,0,yes,northeast,17904.52705,Normal,31-45,18556.19,-651.66,Train,Elevated: smoker,12763.23
+800,42,female,26.18,1,no,southeast,7046.7222,Over,31-45,8552.54,-1505.82,Train,Standard,0.0
+801,64,female,35.97,0,no,southeast,14313.8463,Obese,61+,15855.02,-1541.17,Test,Moderate: obese non-smoker,0.0
+802,21,male,22.3,1,no,southwest,2103.08,Normal,18-30,3194.09,-1091.01,Train,Standard,0.0
+803,18,female,42.24,0,yes,southeast,38792.6856,Obese,18-30,40281.8,-1489.11,Test,High: smoker & obese,36811.06
+804,23,male,26.51,0,no,southeast,1815.8759,Over,18-30,3250.49,-1434.61,Train,Standard,0.0
+805,45,female,35.815,0,no,northwest,7731.85785,Obese,31-45,9172.9,-1441.04,Test,Moderate: obese non-smoker,0.0
+806,40,female,41.42,1,no,northwest,28476.73499,Obese,31-45,8510.47,19966.26,Test,Moderate: obese non-smoker,0.0
+807,19,female,36.575,0,no,northwest,2136.88225,Obese,18-30,4052.53,-1915.65,Test,Moderate: obese non-smoker,0.0
+808,18,male,30.14,0,no,southeast,1131.5066,Obese,18-30,2868.71,-1737.2,Test,Moderate: obese non-smoker,0.0
+809,25,male,25.84,1,no,northeast,3309.7926,Over,18-30,5185.22,-1875.43,Train,Standard,0.0
+810,46,female,30.8,3,no,southwest,9414.92,Obese,46-60,10784.87,-1369.95,Train,Moderate: obese non-smoker,0.0
+811,33,female,42.94,3,no,northwest,6360.9936,Obese,31-45,8439.32,-2078.33,Train,Moderate: obese non-smoker,0.0
+812,54,male,21.01,2,no,southeast,11013.7119,Normal,46-60,12560.45,-1546.74,Train,Standard,0.0
+813,28,male,22.515,2,no,northeast,4428.88785,Normal,18-30,6456.17,-2027.28,Train,Standard,0.0
+814,36,male,34.43,2,no,southeast,5584.3057,Obese,31-45,7227.82,-1643.51,Test,Moderate: obese non-smoker,0.0
+815,20,female,31.46,0,no,southeast,1877.9294,Obese,18-30,3747.51,-1869.58,Train,Moderate: obese non-smoker,0.0
+816,24,female,24.225,0,no,northwest,2842.76075,Normal,18-30,4546.47,-1703.71,Train,Standard,0.0
+817,23,male,37.1,3,no,southwest,3597.596,Obese,18-30,5049.74,-1452.14,Train,Moderate: obese non-smoker,0.0
+818,47,female,26.125,1,yes,northeast,23401.30575,Over,46-60,24367.79,-966.48,Train,Elevated: smoker,13456.93
+819,33,female,35.53,0,yes,northwest,55135.40209,Obese,31-45,39459.85,15675.55,Train,High: smoker & obese,33311.27
+820,45,male,33.7,1,no,southwest,7445.918,Obese,31-45,8186.1,-740.18,Train,Moderate: obese non-smoker,0.0
+821,26,male,17.67,0,no,northwest,2680.9493,Under,18-30,4180.66,-1499.71,Train,Standard,0.0
+822,18,female,31.13,0,no,southeast,1621.8827,Obese,18-30,3563.11,-1941.23,Train,Moderate: obese non-smoker,0.0
+823,44,female,29.81,2,no,southeast,8219.2039,Over,31-45,9874.39,-1655.19,Train,Standard,0.0
+824,60,male,24.32,0,no,northwest,12523.6048,Normal,46-60,13779.87,-1256.27,Train,Standard,0.0
+825,64,female,31.825,2,no,northeast,16069.08475,Obese,61+,18336.29,-2267.21,Train,Moderate: obese non-smoker,0.0
+826,56,male,31.79,2,yes,southeast,43813.8661,Obese,46-60,44765.42,-951.55,Train,High: smoker & obese,31360.57
+827,36,male,28.025,1,yes,northeast,20773.62775,Over,31-45,21647.73,-874.1,Train,Elevated: smoker,14447.93
+828,41,male,30.78,3,yes,northeast,39597.4072,Obese,31-45,40995.93,-1398.52,Test,High: smoker & obese,30833.77
+829,39,male,21.85,1,no,northwest,6117.4945,Normal,31-45,7538.62,-1421.13,Train,Standard,0.0
+830,63,male,33.1,0,no,southwest,13393.756,Obese,61+,14088.88,-695.12,Train,Moderate: obese non-smoker,0.0
+831,36,female,25.84,0,no,northwest,5266.3656,Over,31-45,6702.99,-1436.62,Train,Standard,0.0
+832,28,female,23.845,2,no,northwest,4719.73655,Normal,18-30,6714.25,-1994.51,Train,Standard,0.0
+833,58,male,34.39,0,no,northwest,11743.9341,Obese,46-60,13050.12,-1306.19,Train,Moderate: obese non-smoker,0.0
+834,36,male,33.82,1,no,northwest,5377.4578,Obese,31-45,6893.86,-1516.4,Train,Moderate: obese non-smoker,0.0
+835,42,male,35.97,2,no,southeast,7160.3303,Obese,31-45,8728.36,-1568.03,Train,Moderate: obese non-smoker,0.0
+836,36,male,31.5,0,no,southwest,4402.233,Obese,31-45,5043.16,-640.93,Train,Moderate: obese non-smoker,0.0
+837,56,female,28.31,0,no,northeast,11657.7189,Over,46-60,13271.04,-1613.32,Train,Standard,0.0
+838,35,female,23.465,2,no,northeast,6402.29135,Normal,31-45,8500.0,-2097.71,Train,Standard,0.0
+839,59,female,31.35,0,no,northwest,12622.1795,Obese,46-60,14184.94,-1562.76,Test,Moderate: obese non-smoker,0.0
+840,21,male,31.1,0,no,southwest,1526.312,Obese,18-30,2512.55,-986.24,Train,Moderate: obese non-smoker,0.0
+841,59,male,24.7,0,no,northeast,12323.936,Normal,46-60,13795.36,-1471.42,Test,Standard,0.0
+842,23,female,32.78,2,yes,southeast,36021.0112,Obese,18-30,37521.89,-1500.88,Train,High: smoker & obese,31876.93
+843,57,female,29.81,0,yes,southeast,27533.9129,Over,46-60,28149.98,-616.07,Train,Elevated: smoker,15378.95
+844,53,male,30.495,0,no,northeast,10072.05505,Obese,46-60,11600.42,-1528.36,Train,Moderate: obese non-smoker,0.0
+845,60,female,32.45,0,yes,southeast,45008.9555,Obese,46-60,45850.37,-841.41,Train,High: smoker & obese,31704.81
+846,51,female,34.2,1,no,southwest,9872.701,Obese,46-60,10826.3,-953.6,Train,Moderate: obese non-smoker,0.0
+847,23,male,50.38,1,no,southeast,2438.0552,Obese,18-30,4011.89,-1573.83,Train,Moderate: obese non-smoker,0.0
+848,27,female,24.1,0,no,southwest,2974.126,Normal,18-30,3897.03,-922.9,Train,Standard,0.0
+849,55,male,32.775,0,no,northwest,10601.63225,Obese,46-60,11890.4,-1288.77,Test,Moderate: obese non-smoker,0.0
+850,37,female,30.78,0,yes,northeast,37270.1512,Obese,31-45,38337.31,-1067.16,Train,High: smoker & obese,30833.77
+851,61,male,32.3,2,no,northwest,14119.62,Obese,61+,15880.27,-1760.65,Train,Moderate: obese non-smoker,0.0
+852,46,female,35.53,0,yes,northeast,42111.6647,Obese,46-60,43223.83,-1112.17,Train,High: smoker & obese,33311.27
+853,53,female,23.75,2,no,northeast,11729.6795,Normal,46-60,13751.63,-2021.95,Test,Standard,0.0
+854,49,female,23.845,3,yes,northeast,24106.91255,Normal,46-60,25413.02,-1306.11,Train,Elevated: smoker,12267.73
+855,20,female,29.6,0,no,southwest,1875.344,Over,18-30,2946.45,-1071.11,Train,Standard,0.0
+856,48,female,33.11,0,yes,southeast,40974.1649,Obese,46-60,41734.52,-760.36,Train,High: smoker & obese,32049.05
+857,25,male,24.13,0,yes,northwest,15817.9857,Normal,18-30,16398.21,-580.22,Train,Elevated: smoker,12416.38
+858,25,female,32.23,1,no,southeast,18218.16139,Obese,18-30,5131.88,13086.28,Train,Moderate: obese non-smoker,0.0
+859,57,male,28.1,0,no,southwest,10965.446,Over,46-60,11441.83,-476.38,Test,Standard,0.0
+860,37,female,47.6,2,yes,southwest,46113.511,Obese,31-45,47019.28,-905.77,Test,High: smoker & obese,39606.72
+861,38,female,28.0,3,no,southwest,7151.092,Over,31-45,8424.23,-1273.14,Train,Standard,0.0
+862,55,female,33.535,2,no,northwest,12269.68865,Obese,46-60,14154.95,-1885.26,Train,Moderate: obese non-smoker,0.0
+863,36,female,19.855,0,no,northeast,5458.04645,Normal,31-45,7186.24,-1728.19,Train,Standard,0.0
+864,51,male,25.4,0,no,southwest,8782.469,Over,46-60,9236.98,-454.51,Test,Standard,0.0
+865,40,male,29.9,2,no,southwest,6600.361,Over,31-45,7426.13,-825.77,Train,Standard,0.0
+866,18,male,37.29,0,no,southeast,1141.4451,Obese,18-30,2809.27,-1667.82,Train,Moderate: obese non-smoker,0.0
+867,57,male,43.7,1,no,southwest,11576.13,Obese,46-60,12271.99,-695.86,Train,Moderate: obese non-smoker,0.0
+868,61,male,23.655,0,no,northeast,13129.60345,Normal,61+,14641.68,-1512.08,Train,Standard,0.0
+869,25,female,24.3,3,no,southwest,4391.652,Normal,18-30,5949.53,-1557.88,Train,Standard,0.0
+870,50,male,36.2,0,no,southwest,8457.818,Obese,46-60,8979.47,-521.65,Train,Moderate: obese non-smoker,0.0
+871,26,female,29.48,1,no,southeast,3392.3652,Over,18-30,5124.14,-1731.77,Train,Standard,0.0
+872,42,male,24.86,0,no,southeast,5966.8874,Normal,31-45,7076.77,-1109.88,Test,Standard,0.0
+873,43,male,30.1,1,no,southwest,6849.026,Obese,31-45,7632.25,-783.22,Test,Moderate: obese non-smoker,0.0
+874,44,male,21.85,3,no,northeast,8891.1395,Normal,31-45,10900.63,-2009.49,Train,Standard,0.0
+875,23,female,28.12,0,no,northwest,2690.1138,Over,18-30,4384.82,-1694.71,Test,Standard,0.0
+876,49,female,27.1,1,no,southwest,26140.3603,Over,46-60,10030.62,16109.74,Test,Standard,0.0
+877,33,male,33.44,5,no,southeast,6653.7886,Obese,31-45,8938.82,-2285.03,Train,Moderate: obese non-smoker,0.0
+878,41,male,28.8,1,no,southwest,6282.235,Over,31-45,6915.28,-633.05,Train,Standard,0.0
+879,37,female,29.5,2,no,southwest,6311.952,Over,31-45,7387.32,-1075.37,Train,Standard,0.0
+880,22,male,34.8,3,no,southwest,3443.064,Obese,18-30,4947.53,-1504.47,Train,Moderate: obese non-smoker,0.0
+881,23,male,27.36,1,no,northwest,2789.0574,Over,18-30,4472.62,-1683.56,Train,Standard,0.0
+882,21,female,22.135,0,no,northeast,2585.85065,Normal,18-30,4633.35,-2047.5,Train,Standard,0.0
+883,51,female,37.05,3,yes,northeast,46255.1125,Obese,46-60,47994.27,-1739.16,Train,High: smoker & obese,34104.07
+884,25,male,26.695,4,no,northwest,4877.98105,Over,18-30,7096.97,-2218.99,Test,Standard,0.0
+885,32,male,28.93,1,yes,southeast,19719.6947,Over,31-45,20383.42,-663.73,Train,Elevated: smoker,14919.96
+886,57,male,28.975,0,yes,northeast,27218.43725,Over,46-60,27897.35,-678.91,Train,Elevated: smoker,14943.43
+887,36,female,30.02,0,no,northwest,5272.1758,Obese,31-45,6843.97,-1571.79,Train,Moderate: obese non-smoker,0.0
+888,22,male,39.5,0,no,southwest,1682.597,Obese,18-30,2556.11,-873.51,Train,Moderate: obese non-smoker,0.0
+889,57,male,33.63,1,no,northwest,11945.1327,Obese,46-60,13441.57,-1496.44,Train,Moderate: obese non-smoker,0.0
+890,64,female,26.885,0,yes,northwest,29330.98315,Over,61+,30053.23,-722.25,Train,Elevated: smoker,13853.33
+891,36,female,29.04,4,no,southeast,7243.8136,Over,31-45,9367.77,-2123.96,Train,Standard,0.0
+892,54,male,24.035,0,no,northeast,10422.91665,Normal,46-60,11845.65,-1422.73,Train,Standard,0.0
+893,47,male,38.94,2,yes,southeast,44202.6536,Obese,46-60,45272.8,-1070.15,Train,High: smoker & obese,35089.85
+894,62,male,32.11,0,no,northeast,13555.0049,Obese,61+,15177.83,-1622.83,Train,Moderate: obese non-smoker,0.0
+895,61,female,44.0,0,no,southwest,13063.883,Obese,61+,13831.53,-767.65,Train,Moderate: obese non-smoker,0.0
+896,43,female,20.045,2,yes,northeast,19798.05455,Normal,31-45,20831.97,-1033.92,Train,Elevated: smoker,10285.74
+897,19,male,25.555,1,no,northwest,2221.56445,Over,18-30,4049.9,-1828.34,Train,Standard,0.0
+898,18,female,40.26,0,no,southeast,1634.5734,Obese,18-30,3487.21,-1852.64,Train,Moderate: obese non-smoker,0.0
+899,19,female,22.515,0,no,northwest,2117.33885,Normal,18-30,3993.69,-1876.35,Test,Standard,0.0
+900,49,male,22.515,0,no,northeast,8688.85885,Normal,46-60,10101.36,-1412.5,Train,Standard,0.0
+901,60,male,40.92,0,yes,southeast,48673.5588,Obese,46-60,49495.09,-821.53,Train,High: smoker & obese,36122.57
+902,26,male,27.265,3,no,northeast,4661.28635,Over,18-30,6886.74,-2225.45,Train,Standard,0.0
+903,49,male,36.85,0,no,southeast,8125.7845,Obese,46-60,9279.33,-1153.55,Train,Moderate: obese non-smoker,0.0
+904,60,female,35.1,0,no,southwest,12644.589,Obese,46-60,13482.75,-838.16,Train,Moderate: obese non-smoker,0.0
+905,26,female,29.355,2,no,northeast,4564.19145,Over,18-30,6787.88,-2223.69,Test,Standard,0.0
+906,27,male,32.585,3,no,northeast,4846.92015,Obese,18-30,7171.31,-2324.39,Test,Moderate: obese non-smoker,0.0
+907,44,female,32.34,1,no,southeast,7633.7206,Obese,31-45,9244.97,-1611.25,Test,Moderate: obese non-smoker,0.0
+908,63,male,39.8,3,no,southwest,15170.069,Obese,61+,16385.53,-1215.46,Test,Moderate: obese non-smoker,0.0
+909,32,female,24.6,0,yes,southwest,17496.306,Normal,31-45,17438.71,57.6,Train,Elevated: smoker,12661.52
+910,22,male,28.31,1,no,northwest,2639.0429,Over,18-30,4343.39,-1704.35,Train,Standard,0.0
+911,18,male,31.73,0,yes,northeast,33732.6867,Obese,18-30,35063.34,-1330.65,Train,High: smoker & obese,31329.27
+912,59,female,26.695,3,no,northwest,14382.70905,Over,46-60,16400.26,-2017.55,Test,Standard,0.0
+913,44,female,27.5,1,no,southwest,7626.993,Over,31-45,8468.69,-841.7,Train,Standard,0.0
+914,33,male,24.605,2,no,northwest,5257.50795,Normal,31-45,6929.28,-1671.77,Train,Standard,0.0
+915,24,female,33.99,0,no,southeast,2473.3341,Obese,18-30,4195.94,-1722.61,Train,Moderate: obese non-smoker,0.0
+916,43,female,26.885,0,yes,northwest,21774.32215,Over,31-45,22340.97,-566.65,Train,Elevated: smoker,13853.33
+917,45,male,22.895,0,yes,northeast,35069.37452,Normal,31-45,20607.68,14461.69,Test,Elevated: smoker,11772.23
+918,61,female,28.2,0,no,southwest,13041.921,Over,61+,13787.16,-745.24,Test,Standard,0.0
+919,35,female,34.21,1,no,southeast,5245.2269,Obese,31-45,6923.71,-1678.48,Train,Moderate: obese non-smoker,0.0
+920,62,female,25.0,0,no,southwest,13451.122,Over,61+,14244.48,-793.36,Train,Standard,0.0
+921,62,female,33.2,0,no,southwest,13462.52,Obese,61+,14352.04,-889.52,Train,Moderate: obese non-smoker,0.0
+922,38,male,31.0,1,no,southwest,5488.262,Obese,31-45,6304.15,-815.89,Train,Moderate: obese non-smoker,0.0
+923,34,male,35.815,0,no,northwest,4320.41085,Obese,31-45,5652.17,-1331.76,Test,Moderate: obese non-smoker,0.0
+924,43,male,23.2,0,no,southwest,6250.435,Normal,31-45,6729.77,-479.34,Train,Standard,0.0
+925,50,male,32.11,2,no,northeast,25333.33284,Obese,46-60,12101.07,13232.26,Train,Moderate: obese non-smoker,0.0
+926,19,female,23.4,2,no,southwest,2913.569,Normal,18-30,4468.7,-1555.13,Train,Standard,0.0
+927,57,female,20.1,1,no,southwest,12032.326,Normal,46-60,12995.09,-962.76,Test,Standard,0.0
+928,62,female,39.16,0,no,southeast,13470.8044,Obese,61+,14943.27,-1472.47,Train,Moderate: obese non-smoker,0.0
+929,41,male,34.21,1,no,southeast,6289.7549,Obese,31-45,7686.82,-1397.07,Test,Moderate: obese non-smoker,0.0
+930,26,male,46.53,1,no,southeast,2927.0647,Obese,18-30,4455.49,-1528.43,Train,Moderate: obese non-smoker,0.0
+931,39,female,32.5,1,no,southwest,6238.298,Obese,31-45,7242.57,-1004.27,Train,Moderate: obese non-smoker,0.0
+932,46,male,25.8,5,no,southwest,10096.97,Over,46-60,11516.3,-1419.33,Test,Standard,0.0
+933,45,female,35.3,0,no,southwest,7348.142,Obese,31-45,8091.32,-743.18,Test,Moderate: obese non-smoker,0.0
+934,32,male,37.18,2,no,southeast,4673.3922,Obese,31-45,6354.72,-1681.33,Train,Moderate: obese non-smoker,0.0
+935,59,female,27.5,0,no,southwest,12233.828,Over,46-60,12955.35,-721.52,Train,Standard,0.0
+936,44,male,29.735,2,no,northeast,32108.66282,Over,31-45,10050.96,22057.7,Train,Standard,0.0
+937,39,female,24.225,5,no,northwest,8965.79575,Normal,31-45,11357.97,-2392.17,Train,Standard,0.0
+938,18,male,26.18,2,no,southeast,2304.0022,Over,18-30,4294.14,-1990.14,Train,Standard,0.0
+939,53,male,29.48,0,no,southeast,9487.6442,Over,46-60,10554.55,-1066.91,Train,Standard,0.0
+940,18,male,23.21,0,no,southeast,1121.8739,Normal,18-30,2750.59,-1628.72,Train,Standard,0.0
+941,50,female,46.09,1,no,southeast,9549.5651,Obese,46-60,11024.78,-1475.21,Train,Moderate: obese non-smoker,0.0
+942,18,female,40.185,0,no,northeast,2217.46915,Obese,18-30,4366.41,-2148.94,Train,Moderate: obese non-smoker,0.0
+943,19,male,22.61,0,no,northwest,1628.4709,Normal,18-30,3290.27,-1661.8,Train,Standard,0.0
+944,62,male,39.93,0,no,southeast,12982.8747,Obese,61+,14234.24,-1251.37,Train,Moderate: obese non-smoker,0.0
+945,56,female,35.8,1,no,southwest,11674.13,Obese,46-60,12649.25,-975.12,Train,Moderate: obese non-smoker,0.0
+946,42,male,35.8,2,no,southwest,7160.094,Obese,31-45,8088.99,-928.9,Train,Moderate: obese non-smoker,0.0
+947,37,male,34.2,1,yes,northeast,39047.285,Obese,31-45,40174.16,-1126.88,Train,High: smoker & obese,32617.57
+948,42,male,31.255,0,no,northwest,6358.77645,Obese,31-45,7644.41,-1285.63,Train,Moderate: obese non-smoker,0.0
+949,25,male,29.7,3,yes,southwest,19933.458,Over,18-30,20523.57,-590.11,Train,Elevated: smoker,15321.57
+950,57,male,18.335,0,no,northeast,11534.87265,Under,46-60,13042.38,-1507.51,Test,Standard,0.0
+951,51,male,42.9,2,yes,southeast,47462.894,Obese,46-60,48631.54,-1168.65,Train,High: smoker & obese,37155.3
+952,30,female,28.405,1,no,northwest,4527.18295,Over,18-30,6238.02,-1710.84,Train,Standard,0.0
+953,44,male,30.2,2,yes,southwest,38998.546,Obese,31-45,39234.72,-236.17,Train,High: smoker & obese,30531.26
+954,34,male,27.835,1,yes,northwest,20009.63365,Over,31-45,20675.73,-666.1,Train,Elevated: smoker,14348.83
+955,31,male,39.49,1,no,southeast,3875.7341,Obese,31-45,5358.67,-1482.94,Train,Moderate: obese non-smoker,0.0
+956,54,male,30.8,1,yes,southeast,41999.52,Obese,46-60,42714.88,-715.36,Test,High: smoker & obese,30844.2
+957,24,male,26.79,1,no,northwest,12609.88702,Over,18-30,4606.63,8003.26,Test,Standard,0.0
+958,43,male,34.96,1,yes,northeast,41034.2214,Obese,31-45,42125.18,-1090.96,Train,High: smoker & obese,33013.97
+959,48,male,36.67,1,no,northwest,28468.91901,Obese,46-60,10182.44,18286.48,Train,Moderate: obese non-smoker,0.0
+960,19,female,39.615,1,no,northwest,2730.10785,Obese,18-30,4811.37,-2081.26,Test,Moderate: obese non-smoker,0.0
+961,29,female,25.9,0,no,southwest,3353.284,Over,18-30,4212.0,-858.72,Test,Standard,0.0
+962,63,female,35.2,1,no,southeast,14474.675,Obese,61+,16198.96,-1724.28,Train,Moderate: obese non-smoker,0.0
+963,46,male,24.795,3,no,northeast,9500.57305,Normal,46-60,11475.79,-1975.22,Test,Standard,0.0
+964,52,male,36.765,2,no,northwest,26467.09737,Obese,46-60,12323.71,14143.39,Test,Moderate: obese non-smoker,0.0
+965,35,male,27.1,1,no,southwest,4746.344,Over,31-45,5463.67,-717.33,Train,Standard,0.0
+966,51,male,24.795,2,yes,northwest,23967.38305,Normal,46-60,24659.34,-691.96,Train,Elevated: smoker,12763.23
+967,44,male,25.365,1,no,northwest,7518.02535,Over,31-45,8869.68,-1351.65,Train,Standard,0.0
+968,21,male,25.745,2,no,northeast,3279.86855,Over,18-30,5468.93,-2189.06,Test,Standard,0.0
+969,39,female,34.32,5,no,southeast,8596.8278,Obese,31-45,11004.69,-2407.86,Test,Moderate: obese non-smoker,0.0
+970,50,female,28.16,3,no,southeast,10702.6424,Over,46-60,12566.35,-1863.71,Train,Standard,0.0
+971,34,female,23.56,0,no,northeast,4992.3764,Normal,31-45,6714.46,-1722.08,Train,Standard,0.0
+972,22,female,20.235,0,no,northwest,2527.81865,Normal,18-30,4329.04,-1801.22,Test,Standard,0.0
+973,19,female,40.5,0,no,southwest,1759.338,Obese,18-30,2934.03,-1174.69,Train,Moderate: obese non-smoker,0.0
+974,26,male,35.42,0,no,southeast,2322.6218,Obese,18-30,3763.74,-1441.12,Train,Moderate: obese non-smoker,0.0
+975,29,male,22.895,0,yes,northeast,16138.76205,Normal,18-30,16825.95,-687.19,Train,Elevated: smoker,11772.23
+976,48,male,40.15,0,no,southeast,7804.1605,Obese,46-60,8924.31,-1120.15,Train,Moderate: obese non-smoker,0.0
+977,26,male,29.15,1,no,southeast,2902.9065,Over,18-30,4424.25,-1521.34,Train,Standard,0.0
+978,45,female,39.995,3,no,northeast,9704.66805,Obese,31-45,11924.0,-2219.33,Train,Moderate: obese non-smoker,0.0
+979,36,female,29.92,0,no,southeast,4889.0368,Over,31-45,6223.99,-1334.95,Train,Standard,0.0
+980,54,male,25.46,1,no,northeast,25517.11363,Over,46-60,12617.91,12899.2,Train,Standard,0.0
+981,34,male,21.375,0,no,northeast,4500.33925,Normal,31-45,6029.99,-1529.65,Train,Standard,0.0
+982,31,male,25.9,3,yes,southwest,19199.944,Over,31-45,19562.95,-363.01,Train,Elevated: smoker,13339.58
+983,27,female,30.59,1,no,northeast,16796.41194,Obese,18-30,6322.29,10474.12,Train,Moderate: obese non-smoker,0.0
+984,20,male,30.115,5,no,northeast,4915.05985,Obese,18-30,7855.22,-2940.16,Train,Moderate: obese non-smoker,0.0
+985,44,female,25.8,1,no,southwest,7624.63,Over,31-45,8482.83,-858.2,Train,Standard,0.0
+986,43,male,30.115,3,no,northwest,8410.04685,Obese,31-45,10286.23,-1876.18,Test,Moderate: obese non-smoker,0.0
+987,45,female,27.645,1,no,northwest,28340.18885,Over,31-45,9849.21,18490.98,Train,Standard,0.0
+988,34,male,34.675,0,no,northeast,4518.82625,Obese,31-45,6095.15,-1576.32,Train,Moderate: obese non-smoker,0.0
+989,24,female,20.52,0,yes,northeast,14571.8908,Normal,18-30,15544.26,-972.37,Train,Elevated: smoker,10533.49
+990,26,female,19.8,1,no,southwest,3378.91,Normal,18-30,4563.84,-1184.93,Test,Standard,0.0
+991,38,female,27.835,2,no,northeast,7144.86265,Over,31-45,9160.85,-2015.99,Test,Standard,0.0
+992,50,female,31.6,2,no,southwest,10118.424,Obese,46-60,11288.58,-1170.16,Train,Moderate: obese non-smoker,0.0
+993,38,male,28.27,1,no,southeast,5484.4673,Over,31-45,6791.9,-1307.43,Test,Standard,0.0
+994,27,female,20.045,3,yes,northwest,16420.49455,Normal,18-30,17654.7,-1234.21,Test,Elevated: smoker,10285.74
+995,39,female,23.275,3,no,northeast,7986.47525,Normal,31-45,10231.14,-2244.66,Train,Standard,0.0
+996,39,female,34.1,3,no,southwest,7418.522,Obese,31-45,8797.5,-1378.98,Train,Moderate: obese non-smoker,0.0
+997,63,female,36.85,0,no,southeast,13887.9685,Obese,61+,15401.12,-1513.15,Train,Moderate: obese non-smoker,0.0
+998,33,female,36.29,3,no,northeast,6551.7501,Obese,31-45,8928.11,-2376.36,Train,Moderate: obese non-smoker,0.0
+999,36,female,26.885,0,no,northwest,5267.81815,Over,31-45,6694.3,-1426.48,Train,Standard,0.0
+1000,30,male,22.99,2,yes,northwest,17361.7661,Normal,18-30,18186.3,-824.53,Train,Elevated: smoker,11821.78
+1001,24,male,32.7,0,yes,southwest,34472.841,Obese,18-30,34698.44,-225.6,Train,High: smoker & obese,31835.2
+1002,24,male,25.8,0,no,southwest,1972.95,Over,18-30,2744.87,-771.92,Train,Standard,0.0
+1003,48,male,29.6,0,no,southwest,21232.18226,Over,46-60,8195.5,13036.68,Test,Standard,0.0
+1004,47,male,19.19,1,no,northeast,8627.5411,Normal,46-60,10265.88,-1638.34,Test,Standard,0.0
+1005,29,male,31.73,2,no,northwest,4433.3877,Obese,18-30,6290.72,-1857.33,Train,Moderate: obese non-smoker,0.0
+1006,28,male,29.26,2,no,northeast,4438.2634,Over,18-30,6400.1,-1961.84,Train,Standard,0.0
+1007,47,male,28.215,3,yes,northwest,24915.22085,Over,46-60,25872.61,-957.39,Train,Elevated: smoker,14547.03
+1008,25,male,24.985,2,no,northeast,23241.47453,Normal,18-30,5976.45,17265.02,Train,Standard,0.0
+1009,51,male,27.74,1,no,northeast,9957.7216,Over,46-60,11521.01,-1563.29,Train,Standard,0.0
+1010,48,female,22.8,0,no,southwest,8269.044,Normal,46-60,8954.67,-685.63,Train,Standard,0.0
+1011,43,male,20.13,2,yes,southeast,18767.7377,Normal,31-45,19294.38,-526.64,Test,Elevated: smoker,10330.07
+1012,61,female,33.33,4,no,southeast,36580.28216,Obese,61+,17697.49,18882.79,Train,Moderate: obese non-smoker,0.0
+1013,48,male,32.3,1,no,northwest,8765.249,Obese,46-60,10218.77,-1453.52,Test,Moderate: obese non-smoker,0.0
+1014,38,female,27.6,0,no,southwest,5383.536,Over,31-45,6075.21,-691.67,Train,Standard,0.0
+1015,59,male,25.46,0,no,northwest,12124.9924,Over,46-60,13355.55,-1230.56,Train,Standard,0.0
+1016,19,female,24.605,1,no,northwest,2709.24395,Normal,18-30,4760.43,-2051.19,Test,Standard,0.0
+1017,26,female,34.2,2,no,southwest,3987.926,Obese,18-30,5403.97,-1416.04,Train,Moderate: obese non-smoker,0.0
+1018,54,female,35.815,3,no,northwest,12495.29085,Obese,46-60,14544.92,-2049.63,Train,Moderate: obese non-smoker,0.0
+1019,21,female,32.68,2,no,northwest,26018.95052,Obese,18-30,5856.14,20162.81,Train,Moderate: obese non-smoker,0.0
+1020,51,male,37.0,0,no,southwest,8798.593,Obese,46-60,9316.27,-517.68,Train,Moderate: obese non-smoker,0.0
+1021,22,female,31.02,3,yes,southeast,35595.5898,Obese,18-30,37281.33,-1685.74,Train,High: smoker & obese,30958.95
+1022,47,male,36.08,1,yes,southeast,42211.1382,Obese,46-60,43020.75,-809.61,Train,High: smoker & obese,33598.14
+1023,18,male,23.32,1,no,southeast,1711.0268,Normal,18-30,3533.8,-1822.77,Train,Standard,0.0
+1024,47,female,45.32,1,no,southeast,8569.8618,Obese,46-60,10048.42,-1478.56,Test,Moderate: obese non-smoker,0.0
+1025,21,female,34.6,0,no,southwest,2020.177,Obese,18-30,3186.08,-1165.9,Train,Moderate: obese non-smoker,0.0
+1026,19,male,26.03,1,yes,northwest,16450.8947,Over,18-30,17453.33,-1002.44,Train,Elevated: smoker,13407.38
+1027,23,male,18.715,0,no,northwest,21595.38229,Normal,18-30,3760.38,17835.0,Train,Standard,0.0
+1028,54,male,31.6,0,no,southwest,9850.432,Obese,46-60,10439.12,-588.69,Train,Moderate: obese non-smoker,0.0
+1029,37,female,17.29,2,no,northeast,6877.9801,Under,31-45,9008.19,-2130.21,Train,Standard,0.0
+1030,46,female,23.655,1,yes,northwest,21677.28345,Normal,46-60,22354.8,-677.52,Train,Elevated: smoker,12168.63
+1031,55,female,35.2,0,yes,southeast,44423.803,Obese,46-60,45266.94,-843.14,Train,High: smoker & obese,33139.15
+1032,30,female,27.93,0,no,northeast,4137.5227,Over,18-30,5891.35,-1753.83,Train,Standard,0.0
+1033,18,male,21.565,0,yes,northeast,13747.87235,Normal,18-30,14721.39,-973.52,Train,Elevated: smoker,11078.54
+1034,61,male,38.38,0,no,northwest,12950.0712,Obese,61+,14261.49,-1311.42,Train,Moderate: obese non-smoker,0.0
+1035,54,female,23.0,3,no,southwest,12094.478,Normal,46-60,13389.87,-1295.39,Train,Standard,0.0
+1036,22,male,37.07,2,yes,southeast,37484.4493,Obese,18-30,38899.83,-1415.38,Train,High: smoker & obese,34114.5
+1037,45,female,30.495,1,yes,northwest,39725.51805,Obese,31-45,40686.37,-960.85,Train,High: smoker & obese,30685.12
+1038,22,male,28.88,0,no,northeast,2250.8352,Over,18-30,3988.04,-1737.2,Train,Standard,0.0
+1039,19,male,27.265,2,no,northwest,22493.65964,Over,18-30,4819.8,17673.86,Train,Standard,0.0
+1040,35,female,28.025,0,yes,northwest,20234.85475,Over,31-45,20908.29,-673.44,Train,Elevated: smoker,14447.93
+1041,18,male,23.085,0,no,northeast,1704.70015,Normal,18-30,3630.21,-1925.51,Test,Standard,0.0
+1042,20,male,30.685,0,yes,northeast,33475.81715,Obese,18-30,34714.12,-1238.3,Test,High: smoker & obese,30784.22
+1043,28,female,25.8,0,no,southwest,3161.454,Over,18-30,4043.9,-882.45,Train,Standard,0.0
+1044,55,male,35.245,1,no,northeast,11394.06555,Obese,46-60,13087.48,-1693.41,Train,Moderate: obese non-smoker,0.0
+1045,43,female,24.7,2,yes,northwest,21880.82,Normal,31-45,22787.72,-906.9,Train,Elevated: smoker,12713.68
+1046,43,female,25.08,0,no,northeast,7325.0482,Over,31-45,8936.14,-1611.09,Train,Standard,0.0
+1047,22,male,52.58,1,yes,southeast,44501.3982,Obese,18-30,46076.44,-1575.04,Train,High: smoker & obese,42204.17
+1048,25,female,22.515,1,no,northwest,3594.17085,Normal,18-30,5482.0,-1887.83,Train,Standard,0.0
+1049,49,male,30.9,0,yes,southwest,39727.614,Obese,46-60,39584.37,143.24,Train,High: smoker & obese,30896.36
+1050,44,female,36.955,1,no,northwest,8023.13545,Obese,31-45,9651.69,-1628.55,Train,Moderate: obese non-smoker,0.0
+1051,64,male,26.41,0,no,northeast,14394.5579,Over,61+,15934.71,-1540.15,Train,Standard,0.0
+1052,49,male,29.83,1,no,northeast,9288.0267,Over,46-60,10824.66,-1536.63,Test,Standard,0.0
+1053,47,male,29.8,3,yes,southwest,25309.489,Over,46-60,25600.27,-290.78,Train,Elevated: smoker,15373.73
+1054,27,female,21.47,0,no,northwest,3353.4703,Normal,18-30,5004.77,-1651.3,Test,Standard,0.0
+1055,55,male,27.645,0,no,northwest,10594.50155,Over,46-60,11757.32,-1162.82,Test,Standard,0.0
+1056,48,female,28.9,0,no,southwest,8277.523,Over,46-60,8903.95,-626.43,Train,Standard,0.0
+1057,45,female,31.79,0,no,southeast,17929.30337,Obese,31-45,8761.28,9168.02,Train,Moderate: obese non-smoker,0.0
+1058,24,female,39.49,0,no,southeast,2480.9791,Obese,18-30,4150.21,-1669.23,Train,Moderate: obese non-smoker,0.0
+1059,32,male,33.82,1,no,northwest,4462.7218,Obese,31-45,6043.62,-1580.9,Train,Moderate: obese non-smoker,0.0
+1060,24,male,32.01,0,no,southeast,1981.5819,Obese,18-30,3509.76,-1528.18,Train,Moderate: obese non-smoker,0.0
+1061,57,male,27.94,1,no,southeast,11554.2236,Over,46-60,12868.07,-1313.85,Train,Standard,0.0
+1062,59,male,41.14,1,yes,southeast,48970.2476,Obese,46-60,49977.27,-1007.02,Train,High: smoker & obese,36237.32
+1063,36,male,28.595,3,no,northwest,6548.19505,Over,31-45,8329.8,-1781.6,Train,Standard,0.0
+1064,29,female,25.6,4,no,southwest,5708.867,Over,18-30,7350.96,-1642.09,Train,Standard,0.0
+1065,42,female,25.3,1,no,southwest,7045.499,Over,31-45,7919.07,-873.57,Train,Standard,0.0
+1066,48,male,37.29,2,no,southeast,8978.1851,Obese,46-60,10516.32,-1538.13,Train,Moderate: obese non-smoker,0.0
+1067,39,male,42.655,0,no,northeast,5757.41345,Obese,31-45,7190.76,-1433.35,Train,Moderate: obese non-smoker,0.0
+1068,63,male,21.66,1,no,northwest,14349.8544,Normal,61+,15878.24,-1528.39,Train,Standard,0.0
+1069,54,female,31.9,1,no,southeast,10928.849,Obese,46-60,12564.16,-1635.31,Train,Moderate: obese non-smoker,0.0
+1070,37,male,37.07,1,yes,southeast,39871.7043,Obese,31-45,40768.65,-896.95,Test,High: smoker & obese,34114.5
+1071,63,male,31.445,0,no,northeast,13974.45555,Obese,61+,15622.01,-1647.55,Train,Moderate: obese non-smoker,0.0
+1072,21,male,31.255,0,no,northwest,1909.52745,Obese,18-30,3597.12,-1687.59,Train,Moderate: obese non-smoker,0.0
+1073,54,female,28.88,2,no,northeast,12096.6512,Over,46-60,14076.23,-1979.58,Test,Standard,0.0
+1074,60,female,18.335,0,no,northeast,13204.28565,Under,46-60,14965.76,-1761.47,Test,Standard,0.0
+1075,32,female,29.59,1,no,southeast,4562.8421,Over,31-45,6160.6,-1597.76,Train,Standard,0.0
+1076,47,female,32.0,1,no,southwest,8551.347,Obese,46-60,9518.38,-967.03,Train,Moderate: obese non-smoker,0.0
+1077,21,male,26.03,0,no,northeast,2102.2647,Over,18-30,3898.33,-1796.07,Test,Standard,0.0
+1078,28,male,31.68,0,yes,southeast,34672.1472,Obese,18-30,35412.09,-739.94,Test,High: smoker & obese,31303.19
+1079,63,male,33.66,3,no,southeast,15161.5344,Obese,61+,17077.36,-1915.83,Train,Moderate: obese non-smoker,0.0
+1080,18,male,21.78,2,no,southeast,11884.04858,Normal,18-30,4330.72,7553.33,Test,Standard,0.0
+1081,32,male,27.835,1,no,northwest,4454.40265,Over,31-45,5917.64,-1463.24,Test,Standard,0.0
+1082,38,male,19.95,1,no,northwest,5855.9025,Normal,31-45,7306.16,-1450.26,Train,Standard,0.0
+1083,32,male,31.5,1,no,southwest,4076.497,Obese,31-45,4977.04,-900.54,Train,Moderate: obese non-smoker,0.0
+1084,62,female,30.495,2,no,northwest,15019.76005,Obese,61+,17028.63,-2008.87,Train,Moderate: obese non-smoker,0.0
+1085,39,female,18.3,5,yes,southwest,19023.26,Under,31-45,19696.95,-673.69,Test,Elevated: smoker,9375.58
+1086,55,male,28.975,0,no,northeast,10796.35025,Over,46-60,12179.76,-1383.41,Train,Standard,0.0
+1087,57,male,31.54,0,no,northwest,11353.2276,Obese,46-60,12674.83,-1321.6,Train,Moderate: obese non-smoker,0.0
+1088,52,male,47.74,1,no,southeast,9748.9106,Obese,46-60,11003.27,-1254.36,Train,Moderate: obese non-smoker,0.0
+1089,56,male,22.1,0,no,southwest,10577.087,Normal,46-60,11100.67,-523.58,Test,Standard,0.0
+1090,47,male,36.19,0,yes,southeast,41676.0811,Obese,46-60,42293.09,-617.01,Train,High: smoker & obese,33655.51
+1091,55,female,29.83,0,no,northeast,11286.5387,Over,46-60,12875.28,-1588.74,Test,Standard,0.0
+1092,23,male,32.7,3,no,southwest,3591.48,Obese,18-30,5086.33,-1494.85,Train,Moderate: obese non-smoker,0.0
+1093,22,female,30.4,0,yes,northwest,33907.548,Obese,18-30,35055.84,-1148.29,Train,High: smoker & obese,30635.57
+1094,50,female,33.7,4,no,southwest,11299.343,Obese,46-60,12839.35,-1540.01,Train,Moderate: obese non-smoker,0.0
+1095,18,female,31.35,4,no,northeast,4561.1885,Obese,18-30,7576.33,-3015.14,Train,Moderate: obese non-smoker,0.0
+1096,51,female,34.96,2,yes,northeast,44641.1974,Obese,46-60,46137.43,-1496.23,Train,High: smoker & obese,33013.97
+1097,22,male,33.77,0,no,southeast,1674.6323,Obese,18-30,3244.53,-1569.9,Train,Moderate: obese non-smoker,0.0
+1098,52,female,30.875,0,no,northeast,23045.56616,Obese,46-60,11940.58,11104.99,Train,Moderate: obese non-smoker,0.0
+1099,25,female,33.99,1,no,southeast,3227.1211,Obese,18-30,5117.25,-1890.13,Train,Moderate: obese non-smoker,0.0
+1100,33,female,19.095,2,yes,northeast,16776.30405,Normal,31-45,17901.45,-1125.15,Train,Elevated: smoker,9790.24
+1101,53,male,28.6,3,no,southwest,11253.421,Over,46-60,12273.43,-1020.01,Test,Standard,0.0
+1102,29,male,38.94,1,no,southeast,3471.4096,Obese,18-30,5001.58,-1530.17,Train,Moderate: obese non-smoker,0.0
+1103,58,male,36.08,0,no,southeast,11363.2832,Obese,46-60,12590.99,-1227.71,Train,Moderate: obese non-smoker,0.0
+1104,37,male,29.8,0,no,southwest,20420.60465,Over,31-45,5113.96,15306.64,Train,Standard,0.0
+1105,54,female,31.24,0,no,southeast,10338.9316,Obese,46-60,11785.53,-1446.6,Train,Moderate: obese non-smoker,0.0
+1106,49,female,29.925,0,no,northwest,8988.15875,Over,46-60,10308.89,-1320.73,Test,Standard,0.0
+1107,50,female,26.22,2,no,northwest,10493.9458,Over,46-60,12243.44,-1749.49,Train,Standard,0.0
+1108,26,male,30.0,1,no,southwest,2904.088,Obese,18-30,3952.13,-1048.04,Train,Moderate: obese non-smoker,0.0
+1109,45,male,20.35,3,no,southeast,8605.3615,Normal,31-45,10330.38,-1725.02,Train,Standard,0.0
+1110,54,female,32.3,1,no,northeast,11512.405,Obese,46-60,13439.41,-1927.0,Train,Moderate: obese non-smoker,0.0
+1111,38,male,38.39,3,yes,southeast,41949.2441,Obese,31-45,43254.71,-1305.47,Train,High: smoker & obese,34802.98
+1112,48,female,25.85,3,yes,southeast,24180.9335,Over,46-60,25235.94,-1055.01,Train,Elevated: smoker,13313.5
+1113,28,female,26.315,3,no,northwest,5312.16985,Over,18-30,7477.83,-2165.66,Train,Standard,0.0
+1114,23,male,24.51,0,no,northeast,2396.0959,Normal,18-30,4145.7,-1749.6,Train,Standard,0.0
+1115,55,male,32.67,1,no,southeast,10807.4863,Obese,46-60,12230.31,-1422.82,Train,Moderate: obese non-smoker,0.0
+1116,41,male,29.64,5,no,northeast,9222.4026,Over,31-45,11564.13,-2341.73,Test,Standard,0.0
+1117,25,male,33.33,2,yes,southeast,36124.5737,Obese,18-30,37368.02,-1243.45,Train,High: smoker & obese,32163.8
+1118,33,male,35.75,1,yes,southeast,38282.7495,Obese,31-45,39209.17,-926.42,Train,High: smoker & obese,33426.02
+1119,30,female,19.95,3,no,northwest,5693.4305,Normal,18-30,7876.54,-2183.11,Train,Standard,0.0
+1120,23,female,31.4,0,yes,southwest,34166.273,Obese,18-30,34604.57,-438.3,Train,High: smoker & obese,31157.15
+1121,46,male,38.17,2,no,southeast,8347.1643,Obese,46-60,9877.63,-1530.47,Train,Moderate: obese non-smoker,0.0
+1122,53,female,36.86,3,yes,northwest,46661.4424,Obese,46-60,48173.95,-1512.51,Test,High: smoker & obese,34004.97
+1123,27,female,32.395,1,no,northeast,18903.49141,Obese,18-30,6307.29,12596.2,Train,Moderate: obese non-smoker,0.0
+1124,23,female,42.75,1,yes,northeast,40904.1995,Obese,18-30,42733.6,-1829.4,Train,High: smoker & obese,37077.06
+1125,63,female,25.08,0,no,northwest,14254.6082,Over,61+,15768.33,-1513.72,Test,Standard,0.0
+1126,55,male,29.9,0,no,southwest,10214.636,Over,46-60,10652.7,-438.06,Train,Standard,0.0
+1127,35,female,35.86,2,no,southeast,5836.5204,Obese,31-45,7694.11,-1857.59,Test,Moderate: obese non-smoker,0.0
+1128,34,male,32.8,1,no,southwest,14358.36437,Obese,31-45,5375.49,8982.87,Train,Moderate: obese non-smoker,0.0
+1129,19,female,18.6,0,no,southwest,1728.897,Normal,18-30,2940.37,-1211.47,Train,Standard,0.0
+1130,39,female,23.87,5,no,southeast,8582.3023,Normal,31-45,10915.84,-2333.54,Train,Standard,0.0
+1131,27,male,45.9,2,no,southwest,3693.428,Obese,18-30,4757.12,-1063.69,Train,Moderate: obese non-smoker,0.0
+1132,57,male,40.28,0,no,northeast,20709.02034,Obese,46-60,13035.67,7673.35,Train,Moderate: obese non-smoker,0.0
+1133,52,female,18.335,0,no,northwest,9991.03765,Under,46-60,11435.6,-1444.56,Train,Standard,0.0
+1134,28,male,33.82,0,no,northwest,19673.33573,Obese,18-30,4536.19,15137.15,Train,Moderate: obese non-smoker,0.0
+1135,50,female,28.12,3,no,northwest,11085.5868,Over,46-60,13011.76,-1926.17,Train,Standard,0.0
+1136,44,female,25.0,1,no,southwest,7623.518,Over,31-45,8489.48,-865.96,Train,Standard,0.0
+1137,26,female,22.23,0,no,northwest,3176.2877,Normal,18-30,4845.38,-1669.09,Train,Standard,0.0
+1138,33,male,30.25,0,no,southeast,3704.3545,Obese,31-45,5044.76,-1340.41,Train,Moderate: obese non-smoker,0.0
+1139,19,female,32.49,0,yes,northwest,36898.73308,Obese,18-30,35812.16,1086.57,Train,High: smoker & obese,31725.67
+1140,50,male,37.07,1,no,southeast,9048.0273,Obese,46-60,10397.14,-1349.11,Train,Moderate: obese non-smoker,0.0
+1141,41,female,32.6,3,no,southwest,7954.517,Obese,31-45,9330.29,-1375.77,Train,Moderate: obese non-smoker,0.0
+1142,52,female,24.86,0,no,southeast,27117.99378,Normal,46-60,10936.27,16181.72,Train,Standard,0.0
+1143,39,male,32.34,2,no,southeast,6338.0756,Obese,31-45,7966.17,-1628.09,Train,Moderate: obese non-smoker,0.0
+1144,50,male,32.3,2,no,southwest,9630.397,Obese,46-60,10580.13,-949.73,Train,Moderate: obese non-smoker,0.0
+1145,52,male,32.775,3,no,northwest,11289.10925,Obese,46-60,13141.0,-1851.89,Train,Moderate: obese non-smoker,0.0
+1146,60,male,32.8,0,yes,southwest,52590.82939,Obese,46-60,44686.6,7904.23,Test,High: smoker & obese,31887.36
+1147,20,female,31.92,0,no,northwest,2261.5688,Obese,18-30,4188.76,-1927.19,Train,Moderate: obese non-smoker,0.0
+1148,55,male,21.5,1,no,southwest,10791.96,Normal,46-60,11506.66,-714.7,Train,Standard,0.0
+1149,42,male,34.1,0,no,southwest,5979.731,Obese,31-45,6534.89,-555.16,Train,Moderate: obese non-smoker,0.0
+1150,18,female,30.305,0,no,northeast,2203.73595,Obese,18-30,4448.55,-2244.81,Train,Moderate: obese non-smoker,0.0
+1151,58,female,36.48,0,no,northwest,12235.8392,Obese,46-60,13735.38,-1499.54,Train,Moderate: obese non-smoker,0.0
+1152,43,female,32.56,3,yes,southeast,40941.2854,Obese,31-45,42285.64,-1344.35,Train,High: smoker & obese,31762.18
+1153,35,female,35.815,1,no,northwest,5630.45785,Obese,31-45,7355.45,-1724.99,Train,Moderate: obese non-smoker,0.0
+1154,48,female,27.93,4,no,northwest,11015.1747,Over,46-60,13134.35,-2119.18,Test,Standard,0.0
+1155,36,female,22.135,3,no,northeast,7228.21565,Normal,31-45,9519.64,-2291.42,Train,Standard,0.0
+1156,19,male,44.88,0,yes,southeast,39722.7462,Obese,18-30,41023.79,-1301.04,Train,High: smoker & obese,38188.02
+1157,23,female,23.18,2,no,northwest,14426.07385,Normal,18-30,5994.12,8431.95,Train,Standard,0.0
+1158,20,female,30.59,0,no,northeast,2459.7201,Obese,18-30,4633.32,-2173.6,Train,Moderate: obese non-smoker,0.0
+1159,32,female,41.1,0,no,southwest,3989.841,Obese,31-45,4815.74,-825.9,Train,Moderate: obese non-smoker,0.0
+1160,43,female,34.58,1,no,northwest,7727.2532,Obese,31-45,9383.51,-1656.26,Train,Moderate: obese non-smoker,0.0
+1161,34,male,42.13,2,no,southeast,5124.1887,Obese,31-45,6722.82,-1598.63,Train,Moderate: obese non-smoker,0.0
+1162,30,male,38.83,1,no,southeast,18963.17192,Obese,18-30,5179.36,13783.81,Train,Moderate: obese non-smoker,0.0
+1163,18,female,28.215,0,no,northeast,2200.83085,Over,18-30,4290.2,-2089.37,Test,Standard,0.0
+1164,41,female,28.31,1,no,northwest,7153.5539,Over,31-45,8707.86,-1554.31,Train,Standard,0.0
+1165,35,female,26.125,0,no,northeast,5227.98875,Over,31-45,6909.66,-1681.67,Test,Standard,0.0
+1166,57,male,40.37,0,no,southeast,10982.5013,Obese,46-60,12156.34,-1173.84,Test,Moderate: obese non-smoker,0.0
+1167,29,female,24.6,2,no,southwest,4529.477,Normal,18-30,5791.04,-1261.56,Test,Standard,0.0
+1168,32,male,35.2,2,no,southwest,4670.64,Obese,31-45,5730.39,-1059.75,Test,Moderate: obese non-smoker,0.0
+1169,37,female,34.105,1,no,northwest,6112.35295,Obese,31-45,7826.51,-1714.16,Train,Moderate: obese non-smoker,0.0
+1170,18,male,27.36,1,yes,northeast,17178.6824,Over,18-30,18479.87,-1301.19,Train,Elevated: smoker,14101.08
+1171,43,female,26.7,2,yes,southwest,22478.6,Over,31-45,22728.38,-249.78,Test,Elevated: smoker,13756.84
+1172,56,female,41.91,0,no,southeast,11093.6229,Obese,46-60,12455.12,-1361.5,Train,Moderate: obese non-smoker,0.0
+1173,38,male,29.26,2,no,northwest,6457.8434,Over,31-45,8012.87,-1555.03,Train,Standard,0.0
+1174,29,male,32.11,2,no,northwest,4433.9159,Obese,18-30,6287.57,-1853.65,Train,Moderate: obese non-smoker,0.0
+1175,22,female,27.1,0,no,southwest,2154.361,Over,18-30,3186.1,-1031.74,Train,Standard,0.0
+1176,52,female,24.13,1,yes,northwest,23887.6627,Normal,46-60,24587.92,-700.26,Train,Elevated: smoker,12416.38
+1177,40,female,27.4,1,no,southwest,6496.886,Over,31-45,7365.43,-868.54,Train,Standard,0.0
+1178,23,female,34.865,0,no,northeast,2899.48935,Obese,18-30,4937.98,-2038.49,Train,Moderate: obese non-smoker,0.0
+1179,31,male,29.81,0,yes,southeast,19350.3689,Over,31-45,19858.24,-507.87,Train,Elevated: smoker,15378.95
+1180,42,female,41.325,1,no,northeast,7650.77375,Obese,31-45,9480.94,-1830.17,Test,Moderate: obese non-smoker,0.0
+1181,24,female,29.925,0,no,northwest,2850.68375,Over,18-30,4499.08,-1648.4,Train,Standard,0.0
+1182,25,female,30.3,0,no,southwest,2632.992,Obese,18-30,3723.03,-1090.04,Test,Moderate: obese non-smoker,0.0
+1183,48,female,27.36,1,no,northeast,9447.3824,Over,46-60,11220.24,-1772.86,Train,Standard,0.0
+1184,23,female,28.49,1,yes,southeast,18328.2381,Over,18-30,19411.24,-1083.0,Train,Elevated: smoker,14690.46
+1185,45,male,23.56,2,no,northeast,8603.8234,Normal,31-45,10398.15,-1794.33,Train,Standard,0.0
+1186,20,male,35.625,3,yes,northwest,37465.34375,Obese,18-30,39168.49,-1703.15,Train,High: smoker & obese,33360.82
+1187,62,female,32.68,0,no,northwest,13844.7972,Obese,61+,15442.23,-1597.43,Train,Moderate: obese non-smoker,0.0
+1188,43,female,25.27,1,yes,northeast,21771.3423,Over,31-45,22729.66,-958.32,Train,Elevated: smoker,13010.98
+1189,23,female,28.0,0,no,southwest,13126.67745,Over,18-30,3299.95,9826.73,Train,Standard,0.0
+1190,31,female,32.775,2,no,northwest,5327.40025,Obese,31-45,7346.33,-2018.93,Train,Moderate: obese non-smoker,0.0
+1191,41,female,21.755,1,no,northeast,13725.47184,Normal,31-45,9195.85,4529.62,Train,Standard,0.0
+1192,58,female,32.395,1,no,northeast,13019.16105,Obese,46-60,14986.95,-1967.79,Train,Moderate: obese non-smoker,0.0
+1193,48,female,36.575,0,no,northwest,8671.19125,Obese,46-60,10101.75,-1430.56,Train,Moderate: obese non-smoker,0.0
+1194,31,female,21.755,0,no,northwest,4134.08245,Normal,31-45,5693.98,-1559.9,Train,Standard,0.0
+1195,19,female,27.93,3,no,northwest,18838.70366,Over,18-30,6301.02,12537.68,Train,Standard,0.0
+1196,19,female,30.02,0,yes,northwest,33307.5508,Obese,18-30,34544.4,-1236.85,Train,High: smoker & obese,30437.37
+1197,41,male,33.55,0,no,southeast,5699.8375,Obese,31-45,6908.19,-1208.35,Test,Moderate: obese non-smoker,0.0
+1198,40,male,29.355,1,no,northwest,6393.60345,Over,31-45,7732.41,-1338.81,Train,Standard,0.0
+1199,31,female,25.8,2,no,southwest,4934.705,Over,31-45,6142.72,-1208.02,Test,Standard,0.0
+1200,37,male,24.32,2,no,northwest,6198.7518,Normal,31-45,7813.62,-1614.87,Train,Standard,0.0
+1201,46,male,40.375,2,no,northwest,8733.22925,Obese,46-60,10304.38,-1571.15,Train,Moderate: obese non-smoker,0.0
+1202,22,male,32.11,0,no,northwest,2055.3249,Obese,18-30,3703.42,-1648.1,Train,Moderate: obese non-smoker,0.0
+1203,51,male,32.3,1,no,northeast,9964.06,Obese,46-60,11658.83,-1694.77,Test,Moderate: obese non-smoker,0.0
+1204,18,female,27.28,3,yes,southeast,18223.4512,Over,18-30,19831.09,-1607.64,Train,Elevated: smoker,14059.35
+1205,35,male,17.86,1,no,northwest,5116.5004,Under,31-45,6626.36,-1509.86,Train,Standard,0.0
+1206,59,female,34.8,2,no,southwest,36910.60803,Obese,46-60,14638.63,22271.98,Train,Moderate: obese non-smoker,0.0
+1207,36,male,33.4,2,yes,southwest,38415.474,Obese,31-45,38795.91,-380.44,Test,High: smoker & obese,32200.31
+1208,37,female,25.555,1,yes,northeast,20296.86345,Over,31-45,21315.0,-1018.14,Train,Elevated: smoker,13159.63
+1209,59,male,37.1,1,no,southwest,12347.172,Obese,46-60,13132.75,-785.58,Train,Moderate: obese non-smoker,0.0
+1210,36,male,30.875,1,no,northwest,5373.36425,Obese,31-45,6918.34,-1544.98,Test,Moderate: obese non-smoker,0.0
+1211,39,male,34.1,2,no,southeast,23563.01618,Obese,31-45,7951.54,15611.48,Train,Moderate: obese non-smoker,0.0
+1212,18,male,21.47,0,no,northeast,1702.4553,Normal,18-30,3643.64,-1941.18,Test,Standard,0.0
+1213,52,female,33.3,2,no,southwest,10806.839,Obese,46-60,11969.28,-1162.44,Train,Moderate: obese non-smoker,0.0
+1214,27,female,31.255,1,no,northwest,3956.07145,Obese,18-30,5883.26,-1927.19,Train,Moderate: obese non-smoker,0.0
+1215,18,male,39.14,0,no,northeast,12890.05765,Obese,18-30,3672.47,9217.59,Train,Moderate: obese non-smoker,0.0
+1216,40,male,25.08,0,no,southeast,5415.6612,Over,31-45,6538.76,-1123.1,Train,Standard,0.0
+1217,29,male,37.29,2,no,southeast,4058.1161,Obese,18-30,5799.42,-1741.3,Train,Moderate: obese non-smoker,0.0
+1218,46,female,34.6,1,yes,southwest,41661.602,Obese,46-60,42011.24,-349.64,Train,High: smoker & obese,32826.2
+1219,38,female,30.21,3,no,northwest,7537.1639,Obese,31-45,9667.45,-2130.29,Train,Moderate: obese non-smoker,0.0
+1220,30,female,21.945,1,no,northeast,4718.20355,Normal,18-30,6725.22,-2007.02,Train,Standard,0.0
+1221,40,male,24.97,2,no,southeast,6593.5083,Normal,31-45,8107.9,-1514.39,Test,Standard,0.0
+1222,50,male,25.3,0,no,southeast,8442.667,Over,46-60,9535.14,-1092.47,Train,Standard,0.0
+1223,20,female,24.42,0,yes,southeast,26125.67477,Normal,18-30,16197.94,9927.73,Train,Elevated: smoker,12567.64
+1224,41,male,23.94,1,no,northeast,6858.4796,Normal,31-45,8475.06,-1616.58,Train,Standard,0.0
+1225,33,female,39.82,1,no,southeast,4795.6568,Obese,31-45,6451.95,-1656.29,Test,Moderate: obese non-smoker,0.0
+1226,38,male,16.815,2,no,northeast,6640.54485,Under,31-45,8549.84,-1909.3,Train,Standard,0.0
+1227,42,male,37.18,2,no,southeast,7162.0122,Obese,31-45,8718.31,-1556.3,Train,Moderate: obese non-smoker,0.0
+1228,56,male,34.43,0,no,southeast,10594.2257,Obese,46-60,11814.67,-1220.44,Train,Moderate: obese non-smoker,0.0
+1229,58,male,30.305,0,no,northeast,11938.25595,Obese,46-60,13517.58,-1579.32,Train,Moderate: obese non-smoker,0.0
+1230,52,male,34.485,3,yes,northwest,60021.39897,Obese,46-60,45893.0,14128.4,Train,High: smoker & obese,32766.22
+1231,20,female,21.8,0,yes,southwest,20167.33603,Normal,18-30,14212.41,5954.93,Train,Elevated: smoker,11201.11
+1232,54,female,24.605,3,no,northwest,12479.70895,Normal,46-60,14462.39,-1982.68,Train,Standard,0.0
+1233,58,male,23.3,0,no,southwest,11345.519,Normal,46-60,11880.72,-535.2,Train,Standard,0.0
+1234,45,female,27.83,2,no,southeast,8515.7587,Over,31-45,10186.71,-1670.95,Test,Standard,0.0
+1235,26,male,31.065,0,no,northwest,2699.56835,Obese,18-30,4245.03,-1545.46,Test,Moderate: obese non-smoker,0.0
+1236,63,female,21.66,0,no,northeast,14449.8544,Normal,61+,16230.26,-1780.41,Train,Standard,0.0
+1237,58,female,28.215,0,no,northwest,12224.35085,Over,46-60,13628.36,-1404.01,Train,Standard,0.0
+1238,37,male,22.705,3,no,northeast,6985.50695,Normal,31-45,9044.66,-2059.15,Train,Standard,0.0
+1239,25,female,42.13,1,no,southeast,3238.4357,Obese,18-30,5049.58,-1811.14,Train,Moderate: obese non-smoker,0.0
+1240,52,male,41.8,2,yes,southeast,47269.854,Obese,46-60,48418.33,-1148.48,Train,High: smoker & obese,36581.56
+1241,64,male,36.96,2,yes,southeast,49577.6624,Obese,61+,50769.51,-1191.85,Train,High: smoker & obese,34057.13
+1242,22,female,21.28,3,no,northwest,4296.2712,Normal,18-30,6672.71,-2376.44,Train,Standard,0.0
+1243,28,female,33.11,0,no,southeast,3171.6149,Obese,18-30,4799.64,-1628.03,Train,Moderate: obese non-smoker,0.0
+1244,18,male,33.33,0,no,southeast,1135.9407,Obese,18-30,2842.19,-1706.25,Train,Moderate: obese non-smoker,0.0
+1245,28,male,24.3,5,no,southwest,5615.369,Normal,18-30,7274.32,-1658.95,Test,Standard,0.0
+1246,45,female,25.7,3,no,southwest,9101.798,Over,31-45,10347.75,-1245.95,Train,Standard,0.0
+1247,33,male,29.4,4,no,southwest,6059.173,Over,31-45,7371.78,-1312.61,Train,Standard,0.0
+1248,18,female,39.82,0,no,southeast,1633.9618,Obese,18-30,3490.87,-1856.91,Train,Moderate: obese non-smoker,0.0
+1249,32,male,33.63,1,yes,northeast,37607.5277,Obese,31-45,38798.97,-1191.44,Train,High: smoker & obese,32320.27
+1250,24,male,29.83,0,yes,northeast,18648.4217,Over,18-30,19620.11,-971.69,Train,Elevated: smoker,15389.38
+1251,19,male,19.8,0,no,southwest,1241.565,Normal,18-30,2227.76,-986.2,Train,Standard,0.0
+1252,20,male,27.3,0,yes,southwest,16232.847,Over,18-30,16332.73,-99.88,Test,Elevated: smoker,14069.79
+1253,40,female,29.3,4,no,southwest,15828.82173,Over,31-45,9701.99,6126.83,Train,Standard,0.0
+1254,34,female,27.72,0,no,southeast,4415.1588,Over,31-45,5801.29,-1386.13,Train,Standard,0.0
+1255,42,female,37.9,0,no,southwest,6474.013,Obese,31-45,7205.93,-731.92,Train,Moderate: obese non-smoker,0.0
+1256,51,female,36.385,3,no,northwest,11436.73815,Obese,46-60,13462.23,-2025.49,Train,Moderate: obese non-smoker,0.0
+1257,54,female,27.645,1,no,northwest,11305.93455,Over,46-60,12868.88,-1562.95,Train,Standard,0.0
+1258,55,male,37.715,3,no,northwest,30063.58055,Obese,46-60,14201.68,15861.9,Train,Moderate: obese non-smoker,0.0
+1259,52,female,23.18,0,no,northeast,10197.7722,Normal,46-60,11828.82,-1631.05,Train,Standard,0.0
+1260,32,female,20.52,0,no,northeast,4544.2348,Normal,31-45,6330.48,-1786.25,Test,Standard,0.0
+1261,28,male,37.1,1,no,southwest,3277.161,Obese,18-30,4207.17,-930.01,Train,Moderate: obese non-smoker,0.0
+1262,41,female,28.05,1,no,southeast,6770.1925,Over,31-45,8264.94,-1494.75,Train,Standard,0.0
+1263,43,female,29.9,1,no,southwest,7337.748,Over,31-45,8160.82,-823.07,Train,Standard,0.0
+1264,49,female,33.345,2,no,northeast,10370.91255,Obese,46-60,12457.92,-2087.01,Train,Moderate: obese non-smoker,0.0
+1265,64,male,23.76,0,yes,southeast,26926.5144,Normal,61+,27301.56,-375.05,Test,Elevated: smoker,12223.4
+1266,55,female,30.5,0,no,southwest,10704.47,Obese,46-60,11526.08,-821.61,Train,Moderate: obese non-smoker,0.0
+1267,24,male,31.065,0,yes,northeast,34254.05335,Obese,18-30,35378.62,-1124.57,Train,High: smoker & obese,30982.42
+1268,20,female,33.3,0,no,southwest,1880.487,Obese,18-30,3091.42,-1210.93,Test,Moderate: obese non-smoker,0.0
+1269,45,male,27.5,3,no,southwest,8615.3,Over,31-45,9630.15,-1014.85,Train,Standard,0.0
+1270,26,male,33.915,1,no,northwest,3292.52985,Obese,18-30,5005.45,-1712.92,Train,Moderate: obese non-smoker,0.0
+1271,25,female,34.485,0,no,northwest,3021.80915,Obese,18-30,4774.1,-1752.29,Train,Moderate: obese non-smoker,0.0
+1272,43,male,25.52,5,no,southeast,14478.33015,Over,31-45,11271.85,3206.48,Train,Standard,0.0
+1273,35,male,27.61,1,no,southeast,4747.0529,Over,31-45,6100.21,-1353.16,Train,Standard,0.0
+1274,26,male,27.06,0,yes,southeast,17043.3414,Over,18-30,17602.12,-558.78,Train,Elevated: smoker,13944.61
+1275,57,male,23.7,0,no,southwest,10959.33,Normal,46-60,11478.41,-519.08,Train,Standard,0.0
+1276,22,female,30.4,0,no,northeast,2741.948,Obese,18-30,4853.76,-2111.81,Train,Moderate: obese non-smoker,0.0
+1277,32,female,29.735,0,no,northwest,4357.04365,Over,31-45,5820.36,-1463.32,Test,Standard,0.0
+1278,39,male,29.925,1,yes,northeast,22462.04375,Over,31-45,23343.91,-881.87,Test,Elevated: smoker,15438.93
+1279,25,female,26.79,2,no,northwest,4189.1131,Over,18-30,6230.58,-2041.47,Train,Standard,0.0
+1280,48,female,33.33,0,no,southeast,8283.6807,Obese,46-60,9683.64,-1399.96,Train,Moderate: obese non-smoker,0.0
+1281,47,female,27.645,2,yes,northwest,24535.69855,Over,46-60,25498.56,-962.86,Train,Elevated: smoker,14249.73
+1282,18,female,21.66,0,yes,northeast,14283.4594,Normal,18-30,15472.78,-1189.32,Train,Elevated: smoker,11128.09
+1283,18,male,30.03,1,no,southeast,1720.3537,Obese,18-30,3653.74,-1933.39,Train,Moderate: obese non-smoker,0.0
+1284,61,male,36.3,1,yes,southwest,47403.88,Obese,61+,47689.92,-286.04,Train,High: smoker & obese,33712.88
+1285,47,female,24.32,0,no,northeast,8534.6718,Normal,46-60,10141.74,-1607.07,Train,Standard,0.0
+1286,28,female,17.29,0,no,northeast,3732.6251,Under,18-30,5634.01,-1901.38,Train,Standard,0.0
+1287,36,female,25.9,1,no,southwest,5472.449,Over,31-45,6400.74,-928.29,Train,Standard,0.0
+1288,20,male,39.4,2,yes,southwest,38344.566,Obese,18-30,39236.08,-891.51,Train,High: smoker & obese,35329.78
+1289,44,male,34.32,1,no,southeast,7147.4728,Obese,31-45,8525.88,-1378.41,Train,Moderate: obese non-smoker,0.0
+1290,38,female,19.95,2,no,northeast,7133.9025,Normal,31-45,9226.4,-2092.5,Train,Standard,0.0
+1291,19,male,34.9,0,yes,southwest,34828.654,Obese,18-30,35260.63,-431.98,Train,High: smoker & obese,32982.67
+1292,21,male,23.21,0,no,southeast,1515.3449,Normal,18-30,3043.2,-1527.86,Test,Standard,0.0
+1293,46,male,25.745,3,no,northwest,9301.89355,Over,46-60,11034.39,-1732.5,Train,Standard,0.0
+1294,58,male,25.175,0,no,northeast,11931.12525,Over,46-60,13384.5,-1453.37,Train,Standard,0.0
+1295,20,male,22.0,1,no,southwest,1964.78,Normal,18-30,3091.12,-1126.34,Train,Standard,0.0
+1296,18,male,26.125,0,no,northeast,1708.92575,Over,18-30,3604.94,-1896.01,Train,Standard,0.0
+1297,28,female,26.51,2,no,southeast,4340.4409,Over,18-30,6247.01,-1906.57,Train,Standard,0.0
+1298,33,male,27.455,2,no,northwest,5261.46945,Over,31-45,6905.58,-1644.11,Train,Standard,0.0
+1299,19,female,25.745,1,no,northwest,2710.82855,Over,18-30,4750.95,-2040.12,Test,Standard,0.0
+1300,45,male,30.36,0,yes,southeast,62592.87309,Obese,31-45,38685.25,23907.62,Train,High: smoker & obese,30614.71
+1301,62,male,30.875,3,yes,northwest,46718.16325,Obese,61+,47990.27,-1272.11,Train,High: smoker & obese,30883.32
+1302,25,female,20.8,1,no,southwest,3208.787,Normal,18-30,4410.39,-1201.6,Train,Standard,0.0
+1303,43,male,27.8,0,yes,southwest,37829.7242,Over,31-45,21022.1,16807.62,Test,Elevated: smoker,14330.57
+1304,42,male,24.605,2,yes,northeast,21259.37795,Normal,31-45,22189.83,-930.45,Train,Elevated: smoker,12664.13
+1305,24,female,27.72,0,no,southeast,2464.6188,Over,18-30,4072.33,-1607.71,Test,Standard,0.0
+1306,29,female,21.85,0,yes,northeast,16115.3045,Normal,18-30,16992.22,-876.92,Train,Elevated: smoker,11227.18
+1307,32,male,28.12,4,yes,northwest,21472.4788,Over,31-45,22765.1,-1292.62,Train,Elevated: smoker,14497.48
+1308,25,female,30.2,0,yes,southwest,33900.653,Obese,18-30,34255.11,-354.46,Train,High: smoker & obese,30531.26
+1309,41,male,32.2,2,no,southwest,6875.961,Obese,31-45,7846.87,-970.91,Test,Moderate: obese non-smoker,0.0
+1310,42,male,26.315,1,no,northwest,6940.90985,Over,31-45,8293.87,-1352.96,Train,Standard,0.0
+1311,33,female,26.695,0,no,northwest,4571.41305,Over,31-45,6046.3,-1474.89,Train,Standard,0.0
+1312,34,male,42.9,1,no,southwest,4536.259,Obese,31-45,5291.52,-755.26,Train,Moderate: obese non-smoker,0.0
+1313,19,female,34.7,2,yes,southwest,36397.576,Obese,18-30,37428.84,-1031.26,Train,High: smoker & obese,32878.36
+1314,30,female,23.655,3,yes,northwest,18765.87545,Normal,18-30,20014.37,-1248.49,Test,Elevated: smoker,12168.63
+1315,18,male,28.31,1,no,northeast,11272.33139,Over,18-30,4370.89,6901.44,Train,Standard,0.0
+1316,19,female,20.6,0,no,southwest,1731.677,Normal,18-30,2923.74,-1192.06,Test,Standard,0.0
+1317,18,male,53.13,0,no,southeast,1163.4627,Obese,18-30,2677.58,-1514.12,Train,Moderate: obese non-smoker,0.0
+1318,35,male,39.71,4,no,northeast,19496.71917,Obese,31-45,9406.28,10090.44,Train,Moderate: obese non-smoker,0.0
+1319,39,female,26.315,2,no,northwest,7201.70085,Over,31-45,8988.25,-1786.55,Train,Standard,0.0
+1320,31,male,31.065,3,no,northwest,5425.02335,Obese,31-45,7442.03,-2017.01,Train,Moderate: obese non-smoker,0.0
+1321,62,male,26.695,0,yes,northeast,28101.33305,Over,61+,28801.35,-700.02,Test,Elevated: smoker,13754.23
+1322,62,male,38.83,0,no,southeast,12981.3457,Obese,61+,14243.38,-1262.03,Train,Moderate: obese non-smoker,0.0
+1323,42,female,40.37,2,yes,southeast,43896.3763,Obese,31-45,45230.12,-1333.74,Train,High: smoker & obese,35835.71
+1324,31,male,25.935,1,no,northwest,4239.89265,Over,31-45,5740.71,-1500.82,Test,Standard,0.0
+1325,61,male,33.535,0,no,northeast,13143.33665,Obese,61+,14735.27,-1591.93,Train,Moderate: obese non-smoker,0.0
+1326,42,female,32.87,0,no,northeast,7050.0213,Obese,31-45,8767.12,-1717.1,Train,Moderate: obese non-smoker,0.0
+1327,51,male,30.03,1,no,southeast,9377.9047,Obese,46-60,10799.12,-1421.22,Test,Moderate: obese non-smoker,0.0
+1328,23,female,24.225,2,no,northeast,22395.74424,Normal,18-30,6418.94,15976.8,Train,Standard,0.0
+1329,52,male,38.6,2,no,southwest,10325.206,Obese,46-60,11222.59,-897.38,Train,Moderate: obese non-smoker,0.0
+1330,57,female,25.74,2,no,southeast,12629.1656,Over,46-60,14373.11,-1743.94,Test,Standard,0.0
+1331,23,female,33.4,0,no,southwest,10795.93733,Obese,18-30,3430.79,7365.15,Train,Moderate: obese non-smoker,0.0
+1332,52,female,44.7,3,no,southwest,11411.685,Obese,46-60,12658.62,-1246.94,Test,Moderate: obese non-smoker,0.0
+1333,50,male,30.97,3,no,northwest,10600.5483,Obese,46-60,12461.17,-1860.62,Train,Moderate: obese non-smoker,0.0
+1334,18,female,31.92,0,no,northeast,2205.9808,Obese,18-30,4435.13,-2229.15,Train,Moderate: obese non-smoker,0.0
+1335,18,female,36.85,0,no,southeast,1629.8335,Obese,18-30,3515.56,-1885.73,Test,Moderate: obese non-smoker,0.0
+1336,21,female,25.8,0,no,southwest,2007.945,Over,18-30,3083.51,-1075.57,Train,Standard,0.0
+1337,61,female,29.07,0,yes,northwest,29141.3603,Over,61+,29858.77,-717.41,Test,Elevated: smoker,14992.98

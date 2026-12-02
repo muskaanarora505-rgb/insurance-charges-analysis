@@ -1,0 +1,8 @@
+hypothesis,test,p_value,significant_at_5pct
+Smoker vs non-smoker charges,Welch t-test,6.261720774727467e-103,Yes
+Smoker vs non-smoker charges,Mann-Whitney U,5.74701188239214e-130,Yes
+Charges across regions,One-way ANOVA,0.03276288025447231,Yes
+Charges across regions,Kruskal-Wallis,0.20161983372303882,No
+Male vs female charges,Welch t-test,0.033561547636765825,Yes
+Sex vs smoking status,Chi-square,0.0062765550120107375,Yes
+Charges by number of children,One-way ANOVA,0.006133448188176413,Yes

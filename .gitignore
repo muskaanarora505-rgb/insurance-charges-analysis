@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pbix.bak
+.DS_Store

@@ -1,48 +1,64 @@
 # Insurance Charges Analysis & Prediction
 
-## About the Project
+Find what drives medical insurance charges, test those drivers statistically, predict charges for new
+customers with a prediction range, and turn the results into pricing and wellness recommendations.
 
-This project focuses on understanding what factors are related to medical insurance charges and using those factors to predict insurance costs.
+**Stack:** Python, Pandas, SciPy, Statsmodels, Scikit-learn, Streamlit, Power BI
 
-I worked on the project from data exploration to model evaluation, including data preprocessing, feature engineering, handling skewed data, and building regression models.
+## Key results
 
-## Dataset
+| | |
+|---|---|
+| Strongest driver | Smokers pay **3.8×** more (32.0K vs 8.4K), Welch t-test p < 1e-100, Cohen's d = 3.2 |
+| Costliest segment | Obese smokers are **10.8% of customers but 34% of total charges** |
+| Interaction effect | Obese smoker: **+33.2K/yr**; non-obese smoker: +13.4K/yr (OLS, HC3 robust errors) |
+| OLS | Adjusted R² 0.749 → **0.865** after adding the smoker × obese interaction and age² |
+| Final model | Linear Regression + engineered interactions: **CV R² 0.85, test R² 0.92, test MAE ≈ 2.0K** |
+| Beat | Tuned Gradient Boosting (CV MAE 2.70K vs 2.56K), Random Forest, Decision Tree |
+| Prediction range | 80% interval from out-of-fold residuals per risk segment (89.6% test coverage) |
+| Business what-if | A smoker who quits saves ≈ 23.8K/yr; a 10% quit rate cuts portfolio cost by ≈ 3.6% |
+| A/B test design | ≈ 1,300 customers per arm to detect a 10% drop in charges (80% power, α = 0.05) |
 
-The dataset contains information about insurance customers, including:
+## What's inside
 
-- Age
-- Sex
-- BMI
-- Number of children
-- Smoking status
-- Region
-- Insurance charges
+```
+insurance_analysis.ipynb   full analysis (runs top to bottom)
+features.py                shared feature engineering + risk segments
+app.py                     Streamlit premium estimator (prediction + range + what-if levers)
+models/                    saved pipeline + interval table (joblib)
+powerbi/                   CSVs for the dashboard (scored data, estimator grid, tests, models)
+figures/                   charts for slides / README
+POWERBI_GUIDE.md           step-by-step dashboard build with DAX measures
+```
 
-## What I Did
+### Notebook flow
+1. Data quality (1 duplicate removed), EDA, smoker × BMI interaction
+2. **Hypothesis tests:** Welch t-test, Mann-Whitney U, one-way ANOVA, Kruskal-Wallis, Levene, Tukey HSD,
+   chi-square, effect size (Cohen's d)
+3. **OLS:** VIF, Breusch-Pagan (heteroscedastic → HC3 robust SEs), interaction model, residual plots
+4. **Box-Cox done correctly:** lambda fitted on train only and inverted with `inv_boxcox`. Shows that R² 0.84
+   on the Box-Cox scale is only 0.64 in money, so the real fix was the missing interaction.
+5. **5 models + 5-fold CV + GridSearchCV**, final model chosen on CV MAE (not on the test set)
+6. Permutation importance, partial dependence, error analysis by segment
+7. Prediction intervals, smoking-cessation scenario, A/B sample-size calculation
+8. Export model + Power BI files
 
-- Explored the dataset and analyzed the distribution of different variables.
-- Used visualizations to understand the relationship between customer characteristics and insurance charges.
-- Performed data preprocessing and feature engineering before building the models.
-- Used Box-Cox transformation to handle skewness in the data.
-- Built regression models to predict insurance charges.
-- Compared model performance using R², MAE, and RMSE.
-- Used cross-validation to check how consistently the models performed.
-- Created a Power BI dashboard to explore insurance-charge patterns.
+## Run
 
-## Results
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+jupyter notebook insurance_analysis.ipynb   # or run all cells in Colab (upload features.py too)
+streamlit run app.py
+```
 
-The regression models achieved an R² score of around **0.85** on the evaluated data.
+**Deploy the app:** push this folder to GitHub → [share.streamlit.io](https://share.streamlit.io) →
+New app → choose repo, `app.py` → Deploy. Keep `models/insurance_model.joblib` and `features.py` in the
+repo, and keep `scikit-learn` pinned to the version that trained the model.
 
-The notebook contains the detailed model evaluation and comparison.
-
-## Tools & Technologies
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- SciPy
-- Scikit-learn
-- Power BI
-- Google Colab
+## Further work
+- Add claims history, chronic conditions and lifestyle data; most remaining error is in non-smokers
+  with unexplained high charges
+- SHAP values for per-customer explanations; fairness check across sex and region
+- Model monitoring (input drift, MAE by segment) and scheduled retraining
+- Serve the model through FastAPI and feed Power BI from a scheduled scoring job instead of static CSVs
