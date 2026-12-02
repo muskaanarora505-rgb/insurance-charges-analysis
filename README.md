@@ -4,7 +4,7 @@ Find what drives medical insurance charges, test those drivers statistically, pr
 customers with a prediction range, and turn the results into pricing and wellness recommendations.
 
 **Stack:** Python, Pandas, SciPy, Statsmodels, Scikit-learn, Streamlit, Power BI
-
+**Live demo:** https://muskaan-insurance-estimator.streamlit.app/
 ## Key results
 
 | | |
